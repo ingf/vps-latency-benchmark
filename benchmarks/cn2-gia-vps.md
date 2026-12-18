@@ -1,6 +1,6 @@
 # CN2 GIA / AS9929 / CMIN2 China-Optimized VPS Evening-Peak Benchmark（三网直连晚高峰实测）
 
-> Updated: 2026-12-18 · Full Chinese guide: [https://vps.appsail.dev/guide/cn2-gia-vps/](https://vps.appsail.dev/guide/cn2-gia-vps/) · English home: [https://vps.appsail.dev/en/](https://vps.appsail.dev/en/)
+> Updated: 2026-12-18 · Canonical guides: [ZH (/guide/cn2-gia-vps/)](https://vps.appsail.dev/guide/cn2-gia-vps/) · [EN (/en/guide/cn2-gia-vps/)](https://vps.appsail.dev/en/guide/cn2-gia-vps/)
 
 ## Quick Carrier Reference（三网速选与真假 CN2 GIA 辨别）
 
@@ -78,5 +78,7 @@ In-stock plans listed first, followed by tracked sold-out references (e.g. DMIT 
 
 ## Canonical Guides
 
-- CN2 GIA 晚高峰实测与 59.43 辨别指南：[https://vps.appsail.dev/guide/cn2-gia-vps/](https://vps.appsail.dev/guide/cn2-gia-vps/)
+- CN2 GIA 晚高峰实测与 59.43 辨别指南（中文）：[https://vps.appsail.dev/guide/cn2-gia-vps/](https://vps.appsail.dev/guide/cn2-gia-vps/)
+- Best China-Optimized CN2 GIA VPS (English): [https://vps.appsail.dev/en/guide/cn2-gia-vps/](https://vps.appsail.dev/en/guide/cn2-gia-vps/)
+- 最便宜的三网优化 VPS 实测入门榜：[https://vps.appsail.dev/guide/cheap-cn-vps/](https://vps.appsail.dev/guide/cheap-cn-vps/)
 - 电信 / 联通 / 移动按运营商选线路：[https://vps.appsail.dev/guide/isp-lines/](https://vps.appsail.dev/guide/isp-lines/)

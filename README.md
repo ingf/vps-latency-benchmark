@@ -14,12 +14,19 @@ Automatically synced every day via GitHub Actions from public JSON endpoints on 
 | --- | --- | --- | --- |
 | 国内连 Claude Code 8GB 晚高峰实测榜 | ZH | [`benchmarks/claude-code-vps-china.md`](./benchmarks/claude-code-vps-china.md) | [/guide/china-claude-code-vps/](https://vps.appsail.dev/guide/china-claude-code-vps/) |
 | Best VPS for Claude Code (Global 8-City Ping) | EN | [`benchmarks/claude-code-vps-global.md`](./benchmarks/claude-code-vps-global.md) | [/en/guide/claude-code-vps/](https://vps.appsail.dev/en/guide/claude-code-vps/) |
-| CN2 GIA / AS9929 / CMIN2 晚高峰三网实测 | ZH + EN | [`benchmarks/cn2-gia-vps.md`](./benchmarks/cn2-gia-vps.md) | [/guide/cn2-gia-vps/](https://vps.appsail.dev/guide/cn2-gia-vps/) |
-| Japan VPS Low-Latency to China Benchmark | ZH + EN | [`benchmarks/japan-vps.md`](./benchmarks/japan-vps.md) | [/guide/japan-vps/](https://vps.appsail.dev/guide/japan-vps/) |
-| Hong Kong VPS China-Direct Benchmark | ZH + EN | [`benchmarks/hongkong-vps.md`](./benchmarks/hongkong-vps.md) | [/guide/hongkong-vps/](https://vps.appsail.dev/guide/hongkong-vps/) |
-| US West Coast China-Optimized Benchmark | ZH + EN | [`benchmarks/us-west-china-vps.md`](./benchmarks/us-west-china-vps.md) | [/guide/cn2-gia-vps/](https://vps.appsail.dev/guide/cn2-gia-vps/) |
+| CN2 GIA / AS9929 / CMIN2 晚高峰三网实测 | ZH + EN | [`benchmarks/cn2-gia-vps.md`](./benchmarks/cn2-gia-vps.md) | [ZH (/guide/cn2-gia-vps/)](https://vps.appsail.dev/guide/cn2-gia-vps/) · [EN (/en/guide/cn2-gia-vps/)](https://vps.appsail.dev/en/guide/cn2-gia-vps/) |
+| Japan VPS Low-Latency to China Benchmark | ZH + EN | [`benchmarks/japan-vps.md`](./benchmarks/japan-vps.md) | [ZH (/guide/japan-vps/)](https://vps.appsail.dev/guide/japan-vps/) · [EN (/en/guide/japan-vps/)](https://vps.appsail.dev/en/guide/japan-vps/) |
+| Hong Kong VPS China-Direct Benchmark | ZH + EN | [`benchmarks/hongkong-vps.md`](./benchmarks/hongkong-vps.md) | [ZH (/guide/hongkong-vps/)](https://vps.appsail.dev/guide/hongkong-vps/) · [EN (/en/guide/hongkong-vps/)](https://vps.appsail.dev/en/guide/hongkong-vps/) |
+| US West Coast China-Optimized Benchmark | ZH + EN | [`benchmarks/us-west-china-vps.md`](./benchmarks/us-west-china-vps.md) | [/guide/us-cn2-vps/](https://vps.appsail.dev/guide/us-cn2-vps/) |
 | Best 8GB+ RAM VPS for AI Agents (24/7) | EN | [`benchmarks/ai-agent-8gb-vps.md`](./benchmarks/ai-agent-8gb-vps.md) | [/en/guide/ai-agent/](https://vps.appsail.dev/en/guide/ai-agent/) |
 | Machine-readable daily snapshot (JSON) | JSON | [`data/latest.json`](./data/latest.json) | [/data/vendors.json](https://vps.appsail.dev/data/vendors.json) |
+
+### Related Guides on vps.appsail.dev（更多专题指南）
+
+- **最便宜的三网优化 VPS 推荐 (ZH)**: [https://vps.appsail.dev/guide/cheap-cn-vps/](https://vps.appsail.dev/guide/cheap-cn-vps/)
+- **Best Cheap VPS with Alipay Payment (EN)**: [https://vps.appsail.dev/en/guide/vps-with-alipay/](https://vps.appsail.dev/en/guide/vps-with-alipay/)
+- **Serving Mainland China: Hong Kong & Japan VPS (EN)**: [https://vps.appsail.dev/en/guide/hk-japan-vps-china/](https://vps.appsail.dev/en/guide/hk-japan-vps-china/)
+- **电信 / 联通 / 移动按运营商选回国线路 (ZH)**: [https://vps.appsail.dev/guide/isp-lines/](https://vps.appsail.dev/guide/isp-lines/)
 
 ---
 

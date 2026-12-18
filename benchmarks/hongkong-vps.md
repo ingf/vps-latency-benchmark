@@ -1,6 +1,6 @@
 # Hong Kong VPS China-Direct Daily & Evening-Peak Benchmark（香港 VPS 回国优化延迟实测）
 
-> Updated: 2026-12-18 · Full guide on vps.appsail.dev: [https://vps.appsail.dev/guide/hongkong-vps/](https://vps.appsail.dev/guide/hongkong-vps/)
+> Updated: 2026-12-18 · Canonical guides on vps.appsail.dev: [ZH (/guide/hongkong-vps/)](https://vps.appsail.dev/guide/hongkong-vps/) · [EN (/en/guide/hongkong-vps/)](https://vps.appsail.dev/en/guide/hongkong-vps/)
 
 Hong Kong VPS plans ranked by China three-carrier daily and 21:00 CST evening-peak ping.
 
@@ -28,5 +28,6 @@ Hong Kong VPS plans ranked by China three-carrier daily and 21:00 CST evening-pe
 
 ## More Benchmarks & Interactive Filters
 
-- Full guide: [https://vps.appsail.dev/guide/hongkong-vps/](https://vps.appsail.dev/guide/hongkong-vps/)
+- Full guide (ZH): [https://vps.appsail.dev/guide/hongkong-vps/](https://vps.appsail.dev/guide/hongkong-vps/)
+- Full guide (EN): [https://vps.appsail.dev/en/guide/hongkong-vps/](https://vps.appsail.dev/en/guide/hongkong-vps/)
 - All regions & live filters: [https://vps.appsail.dev/](https://vps.appsail.dev/) · English: [https://vps.appsail.dev/en/](https://vps.appsail.dev/en/)

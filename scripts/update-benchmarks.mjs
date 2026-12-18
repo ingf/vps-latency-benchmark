@@ -417,7 +417,7 @@ function buildCn2GiaMd(rows, latest) {
 
   return `# CN2 GIA / AS9929 / CMIN2 China-Optimized VPS Evening-Peak Benchmark（三网直连晚高峰实测）
 
-> Updated: ${latest} · Full Chinese guide: [${SITE}/guide/cn2-gia-vps/](${SITE}/guide/cn2-gia-vps/) · English home: [${SITE}/en/](${SITE}/en/)
+> Updated: ${latest} · Canonical guides: [ZH (/guide/cn2-gia-vps/)](${SITE}/guide/cn2-gia-vps/) · [EN (/en/guide/cn2-gia-vps/)](${SITE}/en/guide/cn2-gia-vps/)
 
 ## Quick Carrier Reference（三网速选与真假 CN2 GIA 辨别）
 
@@ -445,12 +445,14 @@ ${mdTable(
 
 ## Canonical Guides
 
-- CN2 GIA 晚高峰实测与 59.43 辨别指南：[${SITE}/guide/cn2-gia-vps/](${SITE}/guide/cn2-gia-vps/)
+- CN2 GIA 晚高峰实测与 59.43 辨别指南（中文）：[${SITE}/guide/cn2-gia-vps/](${SITE}/guide/cn2-gia-vps/)
+- Best China-Optimized CN2 GIA VPS (English): [${SITE}/en/guide/cn2-gia-vps/](${SITE}/en/guide/cn2-gia-vps/)
+- 最便宜的三网优化 VPS 实测入门榜：[${SITE}/guide/cheap-cn-vps/](${SITE}/guide/cheap-cn-vps/)
 - 电信 / 联通 / 移动按运营商选线路：[${SITE}/guide/isp-lines/](${SITE}/guide/isp-lines/)
 `;
 }
 
-function buildRegionChinaMd({ title, subtitle, guidePath, region, note, rows, latest }) {
+function buildRegionChinaMd({ title, subtitle, guidePath, guidePathEn, region, note, rows, latest }) {
   const list = rows
     .filter((r) => r.p.regions.length === 1 && r.p.regions[0] === region)
     .sort((a, b) => (a.p.in_stock === b.p.in_stock ? 0 : a.p.in_stock ? -1 : 1) || pingKey(a.p) - pingKey(b.p) || byPrice(a, b));
@@ -470,9 +472,13 @@ function buildRegionChinaMd({ title, subtitle, guidePath, region, note, rows, la
     r.p.test_ip || '—',
   ]);
 
+  const guideLinksHeader = guidePathEn
+    ? `[ZH (${guidePath})](${SITE}${guidePath}) · [EN (${guidePathEn})](${SITE}${guidePathEn})`
+    : `[${SITE}${guidePath}](${SITE}${guidePath})`;
+
   return `# ${title}
 
-> Updated: ${latest} · Full guide on vps.appsail.dev: [${SITE}${guidePath}](${SITE}${guidePath})
+> Updated: ${latest} · Canonical guides on vps.appsail.dev: ${guideLinksHeader}
 
 ${subtitle}
 
@@ -485,7 +491,7 @@ ${mdTable(
 
 ## More Benchmarks & Interactive Filters
 
-- Full guide: [${SITE}${guidePath}](${SITE}${guidePath})
+- Full guide (ZH): [${SITE}${guidePath}](${SITE}${guidePath})${guidePathEn ? `\n- Full guide (EN): [${SITE}${guidePathEn}](${SITE}${guidePathEn})` : ''}
 - All regions & live filters: [${SITE}/](${SITE}/) · English: [${SITE}/en/](${SITE}/en/)
 `;
 }
@@ -531,7 +537,7 @@ function buildUsWestChinaMd(rows, latest) {
 
   return `# US West Coast China-Optimized VPS Evening-Peak Benchmark（美西优化线路晚高峰实测）
 
-> Updated: ${latest} · Related guides: [CN2 GIA Guide](${SITE}/guide/cn2-gia-vps/) · [ISP Routes](${SITE}/guide/isp-lines/) · [China Claude Code VPS](${SITE}/guide/china-claude-code-vps/)
+> Updated: ${latest} · Canonical guide: [${SITE}/guide/us-cn2-vps/](${SITE}/guide/us-cn2-vps/) · Related: [CN2 GIA Guide (ZH)](${SITE}/guide/cn2-gia-vps/) · [CN2 GIA Guide (EN)](${SITE}/en/guide/cn2-gia-vps/)
 
 US West Coast data centres (Los Angeles, San Jose / Silicon Valley) sit around **150–180 ms** from mainland China by physical distance, but China-optimized routes (**CN2 GIA**, **AS9929**, **CMIN2**) keep evening-peak packet loss near zero while offering much higher bandwidth and RAM-per-dollar than Asia nodes—and full Anthropic/Claude region support.
 
@@ -548,6 +554,12 @@ ${mdTable(
   ['Vendor / 商家', 'Plan / 套餐', 'Location', 'Specs', 'Monthly (USD)', 'China Daily Ping', 'China 21:00 Peak', 'US Probe Ping'],
   budget8g,
 )}
+
+## Canonical Guides
+
+- 晚高峰不丢包的美国 VPS 推荐（美西 CN2 GIA / 9929 / CMIN2 实测）：[${SITE}/guide/us-cn2-vps/](${SITE}/guide/us-cn2-vps/)
+- 最便宜的三网优化 VPS 推荐：[${SITE}/guide/cheap-cn-vps/](${SITE}/guide/cheap-cn-vps/)
+- 国内连 Claude Code VPS 推荐：[${SITE}/guide/china-claude-code-vps/](${SITE}/guide/china-claude-code-vps/)
 `;
 }
 
@@ -651,12 +663,19 @@ Automatically synced every day via GitHub Actions from public JSON endpoints on 
 | --- | --- | --- | --- |
 | 国内连 Claude Code 8GB 晚高峰实测榜 | ZH | [\`benchmarks/claude-code-vps-china.md\`](./benchmarks/claude-code-vps-china.md) | [/guide/china-claude-code-vps/](${SITE}/guide/china-claude-code-vps/) |
 | Best VPS for Claude Code (Global 8-City Ping) | EN | [\`benchmarks/claude-code-vps-global.md\`](./benchmarks/claude-code-vps-global.md) | [/en/guide/claude-code-vps/](${SITE}/en/guide/claude-code-vps/) |
-| CN2 GIA / AS9929 / CMIN2 晚高峰三网实测 | ZH + EN | [\`benchmarks/cn2-gia-vps.md\`](./benchmarks/cn2-gia-vps.md) | [/guide/cn2-gia-vps/](${SITE}/guide/cn2-gia-vps/) |
-| Japan VPS Low-Latency to China Benchmark | ZH + EN | [\`benchmarks/japan-vps.md\`](./benchmarks/japan-vps.md) | [/guide/japan-vps/](${SITE}/guide/japan-vps/) |
-| Hong Kong VPS China-Direct Benchmark | ZH + EN | [\`benchmarks/hongkong-vps.md\`](./benchmarks/hongkong-vps.md) | [/guide/hongkong-vps/](${SITE}/guide/hongkong-vps/) |
-| US West Coast China-Optimized Benchmark | ZH + EN | [\`benchmarks/us-west-china-vps.md\`](./benchmarks/us-west-china-vps.md) | [/guide/cn2-gia-vps/](${SITE}/guide/cn2-gia-vps/) |
+| CN2 GIA / AS9929 / CMIN2 晚高峰三网实测 | ZH + EN | [\`benchmarks/cn2-gia-vps.md\`](./benchmarks/cn2-gia-vps.md) | [ZH (/guide/cn2-gia-vps/)](${SITE}/guide/cn2-gia-vps/) · [EN (/en/guide/cn2-gia-vps/)](${SITE}/en/guide/cn2-gia-vps/) |
+| Japan VPS Low-Latency to China Benchmark | ZH + EN | [\`benchmarks/japan-vps.md\`](./benchmarks/japan-vps.md) | [ZH (/guide/japan-vps/)](${SITE}/guide/japan-vps/) · [EN (/en/guide/japan-vps/)](${SITE}/en/guide/japan-vps/) |
+| Hong Kong VPS China-Direct Benchmark | ZH + EN | [\`benchmarks/hongkong-vps.md\`](./benchmarks/hongkong-vps.md) | [ZH (/guide/hongkong-vps/)](${SITE}/guide/hongkong-vps/) · [EN (/en/guide/hongkong-vps/)](${SITE}/en/guide/hongkong-vps/) |
+| US West Coast China-Optimized Benchmark | ZH + EN | [\`benchmarks/us-west-china-vps.md\`](./benchmarks/us-west-china-vps.md) | [/guide/us-cn2-vps/](${SITE}/guide/us-cn2-vps/) |
 | Best 8GB+ RAM VPS for AI Agents (24/7) | EN | [\`benchmarks/ai-agent-8gb-vps.md\`](./benchmarks/ai-agent-8gb-vps.md) | [/en/guide/ai-agent/](${SITE}/en/guide/ai-agent/) |
 | Machine-readable daily snapshot (JSON) | JSON | [\`data/latest.json\`](./data/latest.json) | [/data/vendors.json](${SITE}/data/vendors.json) |
+
+### Related Guides on vps.appsail.dev（更多专题指南）
+
+- **最便宜的三网优化 VPS 推荐 (ZH)**: [${SITE}/guide/cheap-cn-vps/](${SITE}/guide/cheap-cn-vps/)
+- **Best Cheap VPS with Alipay Payment (EN)**: [${SITE}/en/guide/vps-with-alipay/](${SITE}/en/guide/vps-with-alipay/)
+- **Serving Mainland China: Hong Kong & Japan VPS (EN)**: [${SITE}/en/guide/hk-japan-vps-china/](${SITE}/en/guide/hk-japan-vps-china/)
+- **电信 / 联通 / 移动按运营商选回国线路 (ZH)**: [${SITE}/guide/isp-lines/](${SITE}/guide/isp-lines/)
 
 ---
 
@@ -722,6 +741,7 @@ async function main() {
       title: 'Japan VPS Low-Latency to China Daily & Evening-Peak Benchmark（日本 VPS 回国延迟实测）',
       subtitle: 'Tokyo and Osaka VPS plans measured from China Telecom, Unicom, and Mobile probes (daily baseline + 21:00 CST evening peak).',
       guidePath: '/guide/japan-vps/',
+      guidePathEn: '/en/guide/japan-vps/',
       region: '日本',
       note: '> **Key notes**: Japan is inside Anthropic’s supported regions (suitable for running Claude Code & AI agents directly). Standard BGP routes are fast during the day (~55–90 ms) but can experience evening-peak packet loss; CN2 GIA / CMIN2 routes stay much steadier at 21:00 CST.',
       rows,
@@ -731,6 +751,7 @@ async function main() {
       title: 'Hong Kong VPS China-Direct Daily & Evening-Peak Benchmark（香港 VPS 回国优化延迟实测）',
       subtitle: 'Hong Kong VPS plans ranked by China three-carrier daily and 21:00 CST evening-peak ping.',
       guidePath: '/guide/hongkong-vps/',
+      guidePathEn: '/en/guide/hongkong-vps/',
       region: '中国香港',
       note: '> **Key notes**: Hong Kong offers the lowest latency to mainland China (~30–45 ms on China-optimized CN2 GIA / 3-carrier direct routes), ideal for mainland-facing sites and SSH relays. **Hong Kong is NOT in Anthropic’s supported regions** and cannot host Claude Code directly.',
       rows,

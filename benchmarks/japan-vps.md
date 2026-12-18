@@ -1,6 +1,6 @@
 # Japan VPS Low-Latency to China Daily & Evening-Peak Benchmark（日本 VPS 回国延迟实测）
 
-> Updated: 2026-12-18 · Full guide on vps.appsail.dev: [https://vps.appsail.dev/guide/japan-vps/](https://vps.appsail.dev/guide/japan-vps/)
+> Updated: 2026-12-18 · Canonical guides on vps.appsail.dev: [ZH (/guide/japan-vps/)](https://vps.appsail.dev/guide/japan-vps/) · [EN (/en/guide/japan-vps/)](https://vps.appsail.dev/en/guide/japan-vps/)
 
 Tokyo and Osaka VPS plans measured from China Telecom, Unicom, and Mobile probes (daily baseline + 21:00 CST evening peak).
 
@@ -35,5 +35,6 @@ Tokyo and Osaka VPS plans measured from China Telecom, Unicom, and Mobile probes
 
 ## More Benchmarks & Interactive Filters
 
-- Full guide: [https://vps.appsail.dev/guide/japan-vps/](https://vps.appsail.dev/guide/japan-vps/)
+- Full guide (ZH): [https://vps.appsail.dev/guide/japan-vps/](https://vps.appsail.dev/guide/japan-vps/)
+- Full guide (EN): [https://vps.appsail.dev/en/guide/japan-vps/](https://vps.appsail.dev/en/guide/japan-vps/)
 - All regions & live filters: [https://vps.appsail.dev/](https://vps.appsail.dev/) · English: [https://vps.appsail.dev/en/](https://vps.appsail.dev/en/)

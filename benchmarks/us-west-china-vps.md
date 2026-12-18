@@ -1,6 +1,6 @@
 # US West Coast China-Optimized VPS Evening-Peak Benchmark（美西优化线路晚高峰实测）
 
-> Updated: 2026-12-18 · Related guides: [CN2 GIA Guide](https://vps.appsail.dev/guide/cn2-gia-vps/) · [ISP Routes](https://vps.appsail.dev/guide/isp-lines/) · [China Claude Code VPS](https://vps.appsail.dev/guide/china-claude-code-vps/)
+> Updated: 2026-12-18 · Canonical guide: [https://vps.appsail.dev/guide/us-cn2-vps/](https://vps.appsail.dev/guide/us-cn2-vps/) · Related: [CN2 GIA Guide (ZH)](https://vps.appsail.dev/guide/cn2-gia-vps/) · [CN2 GIA Guide (EN)](https://vps.appsail.dev/en/guide/cn2-gia-vps/)
 
 US West Coast data centres (Los Angeles, San Jose / Silicon Valley) sit around **150–180 ms** from mainland China by physical distance, but China-optimized routes (**CN2 GIA**, **AS9929**, **CMIN2**) keep evening-peak packet loss near zero while offering much higher bandwidth and RAM-per-dollar than Asia nodes—and full Anthropic/Claude region support.
 
@@ -47,3 +47,9 @@ US West Coast data centres (Los Angeles, San Jose / Silicon Valley) sit around *
 | [搬瓦工](https://vps.appsail.dev/bandwagonhost/) | 160G KVM PROMO | 各机房同价 | 5 核 / 8G / 160GB SSD | $33.33 | 电信 156 · 联通 185 · 移动 175 ms | 电信 171（丢包 14%） · 联通 195 · 移动 201（丢包 6%） ms | Los Angeles 2 ms · New York 118 ms |
 | [DigitalOcean](https://vps.appsail.dev/digitalocean/) | Basic Droplet 8GiB | 各机房同价 | 4 核 / 8G / 160GiB SSD | $48.00 | 电信 335 · 联通 342 · 移动 193 ms | 电信 330（丢包 15%） · 联通 388 · 移动 141 ms | Los Angeles 10 ms · New York 1 ms |
 | [丽萨主机](https://vps.appsail.dev/lisahost/) | 芝加哥/纽约 双 ISP 家宽 不限流量 Pro | 芝加哥、纽约 | 8 核 / 8G / 120GB NVMe | $59.36 | 电信 198 · 联通 237 · 移动 256 ms | 电信 230（丢包 7%） · 联通 313（丢包 5%） · 移动 282（丢包 13%） ms | Los Angeles 64 ms · New York 2 ms |
+
+## Canonical Guides
+
+- 晚高峰不丢包的美国 VPS 推荐（美西 CN2 GIA / 9929 / CMIN2 实测）：[https://vps.appsail.dev/guide/us-cn2-vps/](https://vps.appsail.dev/guide/us-cn2-vps/)
+- 最便宜的三网优化 VPS 推荐：[https://vps.appsail.dev/guide/cheap-cn-vps/](https://vps.appsail.dev/guide/cheap-cn-vps/)
+- 国内连 Claude Code VPS 推荐：[https://vps.appsail.dev/guide/china-claude-code-vps/](https://vps.appsail.dev/guide/china-claude-code-vps/)
