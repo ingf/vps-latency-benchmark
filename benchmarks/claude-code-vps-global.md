@@ -1,6 +1,6 @@
 # Best VPS for Claude Code: 8GB Plans & 8-City Measured Latency Benchmark
 
-> Updated: 2026-12-18 · Full guide & setup checklist: [https://vps.appsail.dev/en/guide/claude-code-vps/](https://vps.appsail.dev/en/guide/claude-code-vps/)
+> Updated: 2026-12-19 · Full guide & setup checklist: [https://vps.appsail.dev/en/guide/claude-code-vps/](https://vps.appsail.dev/en/guide/claude-code-vps/)
 
 *Scope: Readers outside mainland China, Hong Kong, and Macau. For China/HK/Macau evening-peak routing, see [claude-code-vps-china.md](./claude-code-vps-china.md).*
 
@@ -23,9 +23,9 @@
 | London | [Hostinger](https://vps.appsail.dev/en/hostinger/) | KVM 2 | Manchester | 7 ms | 2 vCPU / 8GB / 100GB NVMe | $8.79 |
 | Frankfurt | [Hostinger](https://vps.appsail.dev/en/hostinger/) | KVM 2 | Frankfurt | 1 ms | 2 vCPU / 8GB / 100GB NVMe | $8.79 |
 | Tokyo | [HostKvm](https://vps.appsail.dev/en/hostkvm/) | Japan Japan-Gold (overseas IP, Tokyo) | Tokyo | 2 ms | 4 vCPU / 8GB / 80GB | $15.00 |
-| Tokyo | [Lcayun](https://vps.appsail.dev/en/lcayun/) | Japan BGP Elastic 2 vCPU 8G | Japan | 1 ms | 2 vCPU / 8GB / 30GB | $16.27 |
+| Tokyo | [Lcayun](https://vps.appsail.dev/en/lcayun/) | Japan BGP Elastic 2 vCPU 8G | Japan | 2 ms | 2 vCPU / 8GB / 30GB | $16.27 |
 | Taipei | [HostKvm](https://vps.appsail.dev/en/hostkvm/) | Japan Japan-Gold (overseas IP, Tokyo) | Tokyo | 34 ms | 4 vCPU / 8GB / 80GB | $15.00 |
-| Taipei | [Lcayun](https://vps.appsail.dev/en/lcayun/) | Japan BGP Elastic 2 vCPU 8G | Japan | 32 ms | 2 vCPU / 8GB / 30GB | $16.27 |
+| Taipei | [Lcayun](https://vps.appsail.dev/en/lcayun/) | Japan BGP Elastic 2 vCPU 8G | Japan | 31 ms | 2 vCPU / 8GB / 30GB | $16.27 |
 | Sydney | [DigitalOcean](https://vps.appsail.dev/en/digitalocean/) | Basic Droplet 8GiB | Sydney | 1 ms | 4 vCPU / 8GB / 160GiB SSD | $48.00 |
 
 ## 8-City Measured Latency Matrix (Cheapest In-Stock 8GB Plans, ms)
@@ -36,14 +36,14 @@
 | [RackNerd](https://vps.appsail.dev/en/racknerd/) | 8 GB KVM VPS Special | 7 vCPU / 8GB / 150GB SSD | $10.00 | 1 | 72 | 169 | 142 | 152 | 118 | 150 | 148 |
 | [HostKvm](https://vps.appsail.dev/en/hostkvm/) | Japan Japan-Gold (overseas IP, Tokyo) | 4 vCPU / 8GB / 80GB | $15.00 | 112 | 161 | 286 | 244 | 253 | 2 | 34 | 133 |
 | [HostKvm](https://vps.appsail.dev/en/hostkvm/) | South Korea KR-Gold (overseas IP, includes mainland optimisation) | 4 vCPU / 8GB / 80GB | $15.00 | 183 | 211 | 314 | 252 | 248 | 34 | 62 | 148 |
-| [Lcayun](https://vps.appsail.dev/en/lcayun/) | US CN2 Elastic 2 vCPU 8G | 2 vCPU / 8GB / 30GB | $15.21 | 21 | 186 | 165 | 135 | 137 | 104 | 148 | 142 |
-| [Lcayun](https://vps.appsail.dev/en/lcayun/) | Japan BGP Elastic 2 vCPU 8G | 2 vCPU / 8GB / 30GB | $16.27 | 141 | 262 | 261 | 237 | 228 | 1 | 32 | 126 |
+| [Lcayun](https://vps.appsail.dev/en/lcayun/) | US CN2 Elastic 2 vCPU 8G | 2 vCPU / 8GB / 30GB | $15.21 | 1 | 65 | 170 | — | 144 | 101 | 152 | 144 |
+| [Lcayun](https://vps.appsail.dev/en/lcayun/) | Japan BGP Elastic 2 vCPU 8G | 2 vCPU / 8GB / 30GB | $16.27 | 213 | 261 | 262 | 227 | 226 | 2 | 31 | 127 |
 | [Lcayun](https://vps.appsail.dev/en/lcayun/) | South Korea CN2 Elastic 2 vCPU 8G | 2 vCPU / 8GB / 20GB | $17.59 | — | — | — | — | — | — | — | — |
 | [RAKsmart](https://vps.appsail.dev/en/raksmart/) | Silicon Valley Enterprise CN2 2 vCPU 8G (traffic billing, 1T) | 2 vCPU / 8GB / 50GB | $18.99 | 11 | 104 | 183 | 138 | 220 | 102 | 139 | 153 |
-| [Lcayun](https://vps.appsail.dev/en/lcayun/) | Singapore Elastic 2 vCPU 8G | 2 vCPU / 8GB / 30GB | $25.34 | 185 | 221 | 335 | 166 | 155 | 67 | 51 | 93 |
+| [Lcayun](https://vps.appsail.dev/en/lcayun/) | Singapore Elastic 2 vCPU 8G | 2 vCPU / 8GB / 30GB | $25.34 | 169 | 215 | 353 | 170 | 155 | 68 | 52 | 93 |
 | [TmhHost](https://vps.appsail.dev/en/tmhhost/) | US 9929 #6 | 4 vCPU / 8GB / 60GB SSD | $25.78 | 7 | 61 | 173 | 133 | 138 | 99 | 169 | 151 |
 | [TmhHost](https://vps.appsail.dev/en/tmhhost/) | US 4837 #6 | 4 vCPU / 8GB / 60GB SSD | $25.78 | 1 | 65 | 172 | 133 | 141 | 113 | 166 | 145 |
-| [Lcayun](https://vps.appsail.dev/en/lcayun/) | Taiwan Elastic 2 vCPU 8G | 2 vCPU / 8GB / 30GB | $26.53 | 212 | 225 | 325 | 265 | 232 | 54 | 2 | 143 |
+| [Lcayun](https://vps.appsail.dev/en/lcayun/) | Taiwan Elastic 2 vCPU 8G | 2 vCPU / 8GB / 30GB | $26.53 | — | — | — | — | — | — | — | — |
 
 ## Related Guides on vps.appsail.dev
 

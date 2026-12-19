@@ -1,6 +1,6 @@
 # US West Coast China-Optimized VPS Evening-Peak Benchmark（美西优化线路晚高峰实测）
 
-> Updated: 2026-12-18 · Canonical guide: [https://vps.appsail.dev/guide/us-cn2-vps/](https://vps.appsail.dev/guide/us-cn2-vps/) · Related: [CN2 GIA Guide (ZH)](https://vps.appsail.dev/guide/cn2-gia-vps/) · [CN2 GIA Guide (EN)](https://vps.appsail.dev/en/guide/cn2-gia-vps/)
+> Updated: 2026-12-19 · Canonical guide: [https://vps.appsail.dev/guide/us-cn2-vps/](https://vps.appsail.dev/guide/us-cn2-vps/) · Related: [CN2 GIA Guide (ZH)](https://vps.appsail.dev/guide/cn2-gia-vps/) · [CN2 GIA Guide (EN)](https://vps.appsail.dev/en/guide/cn2-gia-vps/)
 
 US West Coast data centres (Los Angeles, San Jose / Silicon Valley) sit around **150–180 ms** from mainland China by physical distance, but China-optimized routes (**CN2 GIA**, **AS9929**, **CMIN2**) keep evening-peak packet loss near zero while offering much higher bandwidth and RAM-per-dollar than Asia nodes—and full Anthropic/Claude region support.
 
@@ -25,10 +25,10 @@ US West Coast data centres (Los Angeles, San Jose / Silicon Valley) sit around *
 | [TmhHost](https://vps.appsail.dev/tmhhost/) | 美国 4837 #6 | 洛杉矶 | 4837 | 4 核 / 8G / 60GB SSD | 200Mbps / 5000GB | $25.78 | 电信 172 · 联通 188 · 移动 230 ms | 电信 176（丢包 8%） · 联通 253（丢包 6%） · 移动 291（丢包 11%） ms | 电信 163 · 联通 4837 · 移动 CMI | 有货 | 154.12.37.90 |
 | [搬瓦工](https://vps.appsail.dev/bandwagonhost/) | ECOMMERCE SLA 洛杉矶 20G | 洛杉矶 | CN2 GIA, CMIN2（三网优化） | 2 核 / 1G / 20GB NVMe | 2.5Gbps / 1TB | $20.00 | 电信 150 · 联通 160 · 移动 152 ms | 电信 158 · 联通 165 · 移动 154 ms | 电信 CN2 · 联通 9929 · 移动 CMIN2 | 缺货 | 104.194.81.92 |
 | [搬瓦工](https://vps.appsail.dev/bandwagonhost/) | CN2 GIA ECOMMERCE 20G | 洛杉矶 | CN2 GIA | 2 核 / 1G / 20GB SSD | 2.5Gbps / 1TB | $14.17 | 电信 153 · 联通 159 · 移动 152 ms | 电信 161 · 联通 161 · 移动 152 ms | 电信 CN2 · 联通 9929 · 移动 CMIN2 | 缺货 | 199.19.111.64 |
-| [DMIT](https://vps.appsail.dev/dmit/) | LAX.AS3.Pro.TINY（Premium） | 洛杉矶 | CN2 GIA | 1 核 / 2G / 20GB SSD | 1Gbps / 1000GB | $11.90 | 电信 154 · 联通 157 · 移动 161 ms | 电信 155 · 联通 159 · 移动 185（丢包 13%） ms | 电信 CN2 · 联通 9929 · 移动 CMIN2 | 缺货 | 154.17.2.12 |
-| [DMIT](https://vps.appsail.dev/dmit/) | LAX.AS3.Pro.MEDIUM（Premium） | 洛杉矶 | CN2 GIA | 6 核 / 8G / 160GB SSD | 10Gbps / 15000GB | $219.90 | 电信 154 · 联通 157 · 移动 161 ms | 电信 155 · 联通 159 · 移动 185（丢包 13%） ms | 电信 CN2 · 联通 9929 · 移动 CMIN2 | 缺货 | 154.17.2.12 |
-| [DMIT](https://vps.appsail.dev/dmit/) | LAX.AS3.EB.TINY（Eyeball） | 洛杉矶 | CMIN2 | 1 核 / 2G / 20GB SSD | 2Gbps / 1500GB | $11.90 | 电信 162 · 联通 156 · 移动 163 ms | 电信 164（丢包 13%） · 联通 168 · 移动 157 ms | 电信 CN2 · 联通 9929 · 移动 CMIN2 | 缺货 | 154.17.226.2 |
-| [DMIT](https://vps.appsail.dev/dmit/) | LAX.AS3.EB.MEDIUM（Eyeball） | 洛杉矶 | CMIN2 | 6 核 / 8G / 160GB SSD | 10Gbps / 30000GB | $219.90 | 电信 162 · 联通 156 · 移动 163 ms | 电信 164（丢包 13%） · 联通 168 · 移动 157 ms | 电信 CN2 · 联通 9929 · 移动 CMIN2 | 缺货 | 154.17.226.2 |
+| [DMIT](https://vps.appsail.dev/dmit/) | LAX.AS3.Pro.TINY（Premium） | 洛杉矶 | CN2 GIA | 1 核 / 2G / 20GB SSD | 1Gbps / 1000GB | $11.90 | 电信 155 · 联通 162（丢包 7%） · 移动 155 ms | 电信 155 · 联通 159 · 移动 185（丢包 13%） ms | 电信 CN2 · 联通 9929 · 移动 CMIN2 | 缺货 | 154.17.2.12 |
+| [DMIT](https://vps.appsail.dev/dmit/) | LAX.AS3.Pro.MEDIUM（Premium） | 洛杉矶 | CN2 GIA | 6 核 / 8G / 160GB SSD | 10Gbps / 15000GB | $219.90 | 电信 155 · 联通 162（丢包 7%） · 移动 155 ms | 电信 155 · 联通 159 · 移动 185（丢包 13%） ms | 电信 CN2 · 联通 9929 · 移动 CMIN2 | 缺货 | 154.17.2.12 |
+| [DMIT](https://vps.appsail.dev/dmit/) | LAX.AS3.EB.TINY（Eyeball） | 洛杉矶 | CMIN2 | 1 核 / 2G / 20GB SSD | 2Gbps / 1500GB | $11.90 | 电信 174 · 联通 159 · 移动 155 ms | 电信 164（丢包 13%） · 联通 168 · 移动 157 ms | 电信 CN2 · 联通 9929 · 移动 CMIN2 | 缺货 | 154.17.226.2 |
+| [DMIT](https://vps.appsail.dev/dmit/) | LAX.AS3.EB.MEDIUM（Eyeball） | 洛杉矶 | CMIN2 | 6 核 / 8G / 160GB SSD | 10Gbps / 30000GB | $219.90 | 电信 174 · 联通 159 · 移动 155 ms | 电信 164（丢包 13%） · 联通 168 · 移动 157 ms | 电信 CN2 · 联通 9929 · 移动 CMIN2 | 缺货 | 154.17.226.2 |
 | [丽萨主机](https://vps.appsail.dev/lisahost/) | CERA CN2 GIA 高防 精简版 | 洛杉矶 | CN2 GIA | 1 核 / 512M / 10GB SSD | 10Mbps / 未写明 | $5.96 | 电信 148 · 联通 168 · 移动 186（丢包 9%） ms | 电信 163 · 联通 180 · 移动 185 ms | 电信 163 · 联通 4837 · 移动 CMI | 缺货 | 172.247.109.1 |
 | [丽萨主机](https://vps.appsail.dev/lisahost/) | 洛杉矶 CN2 GIA 不限流量 | 洛杉矶 | CN2 GIA（三网优化） | 8 核 / 8G / 100GB SSD | 20Mbps / 不限 | $208.54 | 电信 148 · 联通 168 · 移动 186（丢包 9%） ms | 电信 163 · 联通 180 · 移动 185 ms | 电信 163 · 联通 4837 · 移动 CMI | 缺货 | 172.247.109.1 |
 | [HostDare](https://vps.appsail.dev/hostdare/) | 洛杉矶 CN2 GIA NVMe CSSD0 | 洛杉矶 | CN2 GIA, 9929, CMIN2（三网优化） | 1 核 / 768M / 10GB NVMe | 30Mbps / 250GB | $3.42 | 电信 156 · 联通 173 · 移动 182 ms | 电信 162 · 联通 188 · 移动 181 ms | 电信 163 · 联通 4837 · 移动 CMI | 缺货 | 185.186.146.8 |
@@ -43,7 +43,7 @@ US West Coast data centres (Los Angeles, San Jose / Silicon Valley) sit around *
 | Vendor / 商家 | Plan / 套餐 | Location | Specs | Monthly (USD) | China Daily Ping | China 21:00 Peak | US Probe Ping |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | [Hostinger](https://vps.appsail.dev/hostinger/) | KVM 2 | 各机房同价 | 2 核 / 8G / 100GB NVMe | $8.79 | 电信 240 · 联通 442 · 移动 151 ms | 电信 275（丢包 25%） · 联通 428（丢包 15%） · 移动 180（丢包 21%） ms | Los Angeles 14 ms · New York 8 ms |
-| [RackNerd](https://vps.appsail.dev/racknerd/) | 8 GB KVM VPS Special | 各机房同价 | 7 核 / 8G / 150GB SSD | $10.00 | 电信 169 · 联通 185 · 移动 210 ms | 电信 181（丢包 5%） · 联通 323（丢包 22%） · 移动 200（丢包 17%） ms | Los Angeles 1 ms · New York 72 ms |
+| [RackNerd](https://vps.appsail.dev/racknerd/) | 8 GB KVM VPS Special | 各机房同价 | 7 核 / 8G / 150GB SSD | $10.00 | 电信 169 · 联通 185 · 移动 210 ms | 电信 176 · 联通 248（丢包 13%） · 移动 208（丢包 10%） ms | Los Angeles 1 ms · New York 72 ms |
 | [搬瓦工](https://vps.appsail.dev/bandwagonhost/) | 160G KVM PROMO | 各机房同价 | 5 核 / 8G / 160GB SSD | $33.33 | 电信 156 · 联通 185 · 移动 175 ms | 电信 171（丢包 14%） · 联通 195 · 移动 201（丢包 6%） ms | Los Angeles 2 ms · New York 118 ms |
 | [DigitalOcean](https://vps.appsail.dev/digitalocean/) | Basic Droplet 8GiB | 各机房同价 | 4 核 / 8G / 160GiB SSD | $48.00 | 电信 335 · 联通 342 · 移动 193 ms | 电信 330（丢包 15%） · 联通 388 · 移动 141 ms | Los Angeles 10 ms · New York 1 ms |
 | [丽萨主机](https://vps.appsail.dev/lisahost/) | 芝加哥/纽约 双 ISP 家宽 不限流量 Pro | 芝加哥、纽约 | 8 核 / 8G / 120GB NVMe | $59.36 | 电信 198 · 联通 237 · 移动 256 ms | 电信 230（丢包 7%） · 联通 313（丢包 5%） · 移动 282（丢包 13%） ms | Los Angeles 64 ms · New York 2 ms |

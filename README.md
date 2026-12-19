@@ -1,6 +1,6 @@
 # VPS Latency & Pricing Benchmark（每日实测 VPS 延迟与价格基准）
 
-> **Last updated**: 2026-12-18 · **Tracked**: 14 vendors, 115 plans · **Live site**: [https://vps.appsail.dev](https://vps.appsail.dev/) ([English](https://vps.appsail.dev/en/))
+> **Last updated**: 2026-12-19 · **Tracked**: 14 vendors, 115 plans · **Live site**: [https://vps.appsail.dev](https://vps.appsail.dev/) ([English](https://vps.appsail.dev/en/))
 
 Open, daily-updated VPS latency, routing, and hand-verified pricing benchmarks for **Claude Code**, **always-on AI agents**, **CN2 GIA / AS9929 / CMIN2 China-optimized routes**, and **Asia-Pacific / US West servers**.
 
@@ -40,17 +40,17 @@ Automatically synced every day via GitHub Actions from public JSON endpoints on 
 | [RackNerd](https://vps.appsail.dev/en/racknerd/) | 8 GB KVM VPS Special | 7 vCPU / 8GB / 150GB SSD | $10.00 | Los Angeles 1 ms · New York 72 ms · Frankfurt 152 ms · Tokyo 118 ms |
 | [HostKvm](https://vps.appsail.dev/en/hostkvm/) | Japan Japan-Gold (overseas IP, Tokyo) | 4 vCPU / 8GB / 80GB | $15.00 | Los Angeles 112 ms · New York 161 ms · Frankfurt 253 ms · Tokyo 2 ms |
 | [HostKvm](https://vps.appsail.dev/en/hostkvm/) | South Korea KR-Gold (overseas IP, includes mainland optimisation) | 4 vCPU / 8GB / 80GB | $15.00 | Los Angeles 183 ms · New York 211 ms · Frankfurt 248 ms · Tokyo 34 ms |
-| [Lcayun](https://vps.appsail.dev/en/lcayun/) | US CN2 Elastic 2 vCPU 8G | 2 vCPU / 8GB / 30GB | $15.21 | Los Angeles 21 ms · New York 186 ms · Frankfurt 137 ms · Tokyo 104 ms |
+| [Lcayun](https://vps.appsail.dev/en/lcayun/) | US CN2 Elastic 2 vCPU 8G | 2 vCPU / 8GB / 30GB | $15.21 | Los Angeles 1 ms · New York 65 ms · Frankfurt 144 ms · Tokyo 101 ms |
 
 ### China Evening-Peak 8GB Direct Mains（国内 21:00 晚高峰 8GB 支持地区直连前 5）
 
 | 商家 | 套餐 | 机房 | 月价 (USD) | 21:00 晚高峰实测 | 去程实测路由 |
 | --- | --- | --- | --- | --- | --- |
-| [V.PS](https://vps.appsail.dev/vpshosting/) | NRT EPYC Flow Gen 2（Performance，CTGNet） | 东京 | $128.51 | 电信 66 · 联通 52（丢包 9%） · 移动 62 ms | 电信 CN2 · 联通 4837 · 移动 CMNET |
+| [V.PS](https://vps.appsail.dev/vpshosting/) | NRT EPYC Flow Gen 2（Performance，CTGNet） | 东京 | $128.25 | 电信 66 · 联通 52（丢包 9%） · 移动 62 ms | 电信 CN2 · 联通 4837 · 移动 CMNET |
 | [莱卡云](https://vps.appsail.dev/lcayun/) | 日本 BGP 弹性 2 核 8G | 日本 | $16.27 | 电信 56 · 联通 56 · 移动 75（丢包 7%） ms | 电信 CN2 · 联通 9929 · 移动 CMIN2 |
 | [华纳云](https://vps.appsail.dev/hncloud/) | 新加坡云 4C8G 5M | 新加坡 | $51.64 | 电信 66 · 联通 70 · 移动 71 ms | 电信 CN2 · 联通 4837 · 移动 CMI |
 | [Jtti](https://vps.appsail.dev/jtti/) | SG CLOUD 4C8G 月付 | 新加坡 | $53.32 | 电信 68（丢包 5%） · 联通 74 · 移动 69（丢包 17%） ms | 电信 CN2 · 联通 4837 · 移动 CMI |
-| [V.PS](https://vps.appsail.dev/vpshosting/) | SIN EPYC Enterprise（Performance，CTGNet） | 新加坡 | $257.07 | 电信 66 · 联通 74（丢包 9%） · 移动 72 ms | 电信 CN2 · 联通 4837 · 移动 CMIN2 |
+| [V.PS](https://vps.appsail.dev/vpshosting/) | SIN EPYC Enterprise（Performance，CTGNet） | 新加坡 | $256.55 | 电信 66 · 联通 74（丢包 9%） · 移动 72 ms | 电信 CN2 · 联通 4837 · 移动 CMIN2 |
 
 ---
 
