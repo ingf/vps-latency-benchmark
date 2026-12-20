@@ -1,6 +1,6 @@
 # Best 8GB+ RAM VPS for AI Agents: Always-On Pricing & Latency Benchmark
 
-> Updated: 2026-12-19 · Full English guide: [https://vps.appsail.dev/en/guide/ai-agent/](https://vps.appsail.dev/en/guide/ai-agent/)
+> Updated: 2026-12-20 · Full English guide: [https://vps.appsail.dev/en/guide/ai-agent/](https://vps.appsail.dev/en/guide/ai-agent/)
 
 ## Why 8GB RAM Is the Sweet Spot for Always-On AI Agents
 
@@ -12,7 +12,7 @@
 
 | Vendor | Plan | Specs (vCPU / RAM / Disk) | Data Centre | Monthly (USD) | Billing | Renewal | Traffic | Global Probe Ping |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| [Hostinger](https://vps.appsail.dev/en/hostinger/) | KVM 2 | 2 vCPU / 8GB / 100GB NVMe | Same price in every data centre | $8.79 | Annual/prepaid | Check renewal | 8TB | Los Angeles 14 ms · New York 8 ms · Frankfurt 1 ms · Tokyo 73 ms · Sydney 99 ms |
+| [Hostinger](https://vps.appsail.dev/en/hostinger/) | KVM 2 | 2 vCPU / 8GB / 100GB NVMe | Same price in every data centre | $8.79 | Annual/prepaid | Check renewal | 8TB | Los Angeles 13 ms · New York 9 ms · Frankfurt 1 ms · Tokyo 74 ms · Sydney 102 ms |
 | [RackNerd](https://vps.appsail.dev/en/racknerd/) | 8 GB KVM VPS Special | 7 vCPU / 8GB / 150GB SSD | Same price in every data centre | $10.00 | Annual/prepaid | Same on renewal | 20TB | Los Angeles 1 ms · New York 72 ms · Frankfurt 152 ms · Tokyo 118 ms · Sydney 148 ms |
 | [HostKvm](https://vps.appsail.dev/en/hostkvm/) | Japan Japan-Gold (overseas IP, Tokyo) | 4 vCPU / 8GB / 80GB | Tokyo | $15.00 | Monthly available | Check renewal | 2000GB | Los Angeles 112 ms · New York 161 ms · Frankfurt 253 ms · Tokyo 2 ms · Sydney 133 ms |
 | [HostKvm](https://vps.appsail.dev/en/hostkvm/) | South Korea KR-Gold (overseas IP, includes mainland optimisation) | 4 vCPU / 8GB / 80GB | South Korea | $15.00 | Monthly available | Check renewal | 1500GB | Los Angeles 183 ms · New York 211 ms · Frankfurt 248 ms · Tokyo 34 ms · Sydney 148 ms |
