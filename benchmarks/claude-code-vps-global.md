@@ -1,6 +1,6 @@
 # Best VPS for Claude Code: 8GB Plans & 8-City Measured Latency Benchmark
 
-> Updated: 2026-12-20 · Full guide & setup checklist: [https://vps.appsail.dev/en/guide/claude-code-vps/](https://vps.appsail.dev/en/guide/claude-code-vps/)
+> Updated: 2026-12-21 · Full guide & setup checklist: [https://vps.appsail.dev/en/guide/claude-code-vps/](https://vps.appsail.dev/en/guide/claude-code-vps/)
 
 *Scope: Readers outside mainland China, Hong Kong, and Macau. For China/HK/Macau evening-peak routing, see [claude-code-vps-china.md](./claude-code-vps-china.md).*
 
@@ -15,13 +15,13 @@
 
 | Your Region | Vendor | Plan | Closest Data Centre | Measured Ping | Specs | Monthly (USD) |
 | --- | --- | --- | --- | --- | --- | --- |
-| Los Angeles | [Hostinger](https://vps.appsail.dev/en/hostinger/) | KVM 2 | Phoenix | 13 ms | 2 vCPU / 8GB / 100GB NVMe | $8.79 |
+| Los Angeles | [Hostinger](https://vps.appsail.dev/en/hostinger/) | KVM 2 | Phoenix | 13 ms | 2 vCPU / 8GB / 100GB NVMe | $8.99 |
 | Los Angeles | [RackNerd](https://vps.appsail.dev/en/racknerd/) | 8 GB KVM VPS Special | United States | 1 ms | 7 vCPU / 8GB / 150GB SSD | $10.00 |
-| New York | [Hostinger](https://vps.appsail.dev/en/hostinger/) | KVM 2 | Boston | 9 ms | 2 vCPU / 8GB / 100GB NVMe | $8.79 |
+| New York | [Hostinger](https://vps.appsail.dev/en/hostinger/) | KVM 2 | Boston | 9 ms | 2 vCPU / 8GB / 100GB NVMe | $8.99 |
 | New York | [DigitalOcean](https://vps.appsail.dev/en/digitalocean/) | Basic Droplet 8GiB | New York | 1 ms | 4 vCPU / 8GB / 160GiB SSD | $48.00 |
-| São Paulo | [Hostinger](https://vps.appsail.dev/en/hostinger/) | KVM 2 | São Paulo | 2 ms | 2 vCPU / 8GB / 100GB NVMe | $8.79 |
-| London | [Hostinger](https://vps.appsail.dev/en/hostinger/) | KVM 2 | Manchester | 7 ms | 2 vCPU / 8GB / 100GB NVMe | $8.79 |
-| Frankfurt | [Hostinger](https://vps.appsail.dev/en/hostinger/) | KVM 2 | Frankfurt | 1 ms | 2 vCPU / 8GB / 100GB NVMe | $8.79 |
+| São Paulo | [Hostinger](https://vps.appsail.dev/en/hostinger/) | KVM 2 | São Paulo | 2 ms | 2 vCPU / 8GB / 100GB NVMe | $8.99 |
+| London | [Hostinger](https://vps.appsail.dev/en/hostinger/) | KVM 2 | Manchester | 7 ms | 2 vCPU / 8GB / 100GB NVMe | $8.99 |
+| Frankfurt | [Hostinger](https://vps.appsail.dev/en/hostinger/) | KVM 2 | Frankfurt | 1 ms | 2 vCPU / 8GB / 100GB NVMe | $8.99 |
 | Tokyo | [HostKvm](https://vps.appsail.dev/en/hostkvm/) | Japan Japan-Gold (overseas IP, Tokyo) | Tokyo | 2 ms | 4 vCPU / 8GB / 80GB | $15.00 |
 | Tokyo | [Lcayun](https://vps.appsail.dev/en/lcayun/) | Japan BGP Elastic 2 vCPU 8G | Japan | 2 ms | 2 vCPU / 8GB / 30GB | $16.27 |
 | Taipei | [HostKvm](https://vps.appsail.dev/en/hostkvm/) | Japan Japan-Gold (overseas IP, Tokyo) | Tokyo | 34 ms | 4 vCPU / 8GB / 80GB | $15.00 |
@@ -32,8 +32,8 @@
 
 | Vendor | Plan | Specs | Monthly (USD) | LA | NY | SP | LON | FRA | TYO | TPE | SYD |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| [Hostinger](https://vps.appsail.dev/en/hostinger/) | KVM 2 | 2 vCPU / 8GB / 100GB NVMe | $8.79 | 13 | 9 | 2 | 7 | 1 | 74 | 54 | 102 |
-| [RackNerd](https://vps.appsail.dev/en/racknerd/) | 8 GB KVM VPS Special | 7 vCPU / 8GB / 150GB SSD | $10.00 | 1 | 72 | 169 | 142 | 152 | 118 | 150 | 148 |
+| [Hostinger](https://vps.appsail.dev/en/hostinger/) | KVM 2 | 2 vCPU / 8GB / 100GB NVMe | $8.99 | 13 | 9 | 2 | 7 | 1 | 74 | 54 | 102 |
+| [RackNerd](https://vps.appsail.dev/en/racknerd/) | 8 GB KVM VPS Special | 7 vCPU / 8GB / 150GB SSD | $10.00 | 1 | 73 | 171 | 136 | 149 | 108 | 147 | 147 |
 | [HostKvm](https://vps.appsail.dev/en/hostkvm/) | Japan Japan-Gold (overseas IP, Tokyo) | 4 vCPU / 8GB / 80GB | $15.00 | 112 | 161 | 286 | 244 | 253 | 2 | 34 | 133 |
 | [HostKvm](https://vps.appsail.dev/en/hostkvm/) | South Korea KR-Gold (overseas IP, includes mainland optimisation) | 4 vCPU / 8GB / 80GB | $15.00 | 183 | 211 | 314 | 252 | 248 | 34 | 62 | 148 |
 | [Lcayun](https://vps.appsail.dev/en/lcayun/) | US CN2 Elastic 2 vCPU 8G | 2 vCPU / 8GB / 30GB | $15.21 | 1 | 65 | 170 | — | 144 | 101 | 152 | 144 |

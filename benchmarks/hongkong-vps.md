@@ -1,6 +1,6 @@
 # Hong Kong VPS China-Direct Daily & Evening-Peak Benchmark（香港 VPS 回国优化延迟实测）
 
-> Updated: 2026-12-20 · Canonical guides on vps.appsail.dev: [ZH (/guide/hongkong-vps/)](https://vps.appsail.dev/guide/hongkong-vps/) · [EN (/en/guide/hongkong-vps/)](https://vps.appsail.dev/en/guide/hongkong-vps/)
+> Updated: 2026-12-21 · Canonical guides on vps.appsail.dev: [ZH (/guide/hongkong-vps/)](https://vps.appsail.dev/guide/hongkong-vps/) · [EN (/en/guide/hongkong-vps/)](https://vps.appsail.dev/en/guide/hongkong-vps/)
 
 Hong Kong VPS plans ranked by China three-carrier daily and 21:00 CST evening-peak ping.
 
@@ -17,14 +17,14 @@ Hong Kong VPS plans ranked by China three-carrier daily and 21:00 CST evening-pe
 | [丽萨主机](https://vps.appsail.dev/lisahost/) | 中国香港三网直连 CMI/CU2/CN2 年付特价 | 中国香港 | CMI（三网优化） | 1 核 / 1G / 10GB NVMe | 50Mbps / 600GB | $7.03 | 电信 28 · 联通 34 · 移动 124（丢包 11%） ms | 电信 38 · 联通 67 · 移动 134 ms | 电信 CN2 · 联通 4837 | 有货 | 154.44.27.223 |
 | [DMIT](https://vps.appsail.dev/dmit/) | HKG.AS3.T1.WEE（Tier 1） | 中国香港 | 普通线路 | 1 核 / 1G / 20GB SSD | 未公布 / 1000GB（双向合计） | $3.08 | 电信 182（丢包 19%） · 联通 114 · 移动 194（丢包 20%） ms | 电信 225（丢包 45%） · 联通 177（丢包 31%） · 移动 187（丢包 15%） ms | 电信 163 · 联通 4837 · 移动 CMIN2 | 有货 | 191.223.210.210 |
 | [DMIT](https://vps.appsail.dev/dmit/) | HKG.AS3.T1.MEDIUM（Tier 1） | 中国香港 | 普通线路 | 4 核 / 8G / 160GB SSD | 未公布 / 32000GB（双向合计） | $49.90 | 电信 182（丢包 19%） · 联通 114 · 移动 194（丢包 20%） ms | 电信 225（丢包 45%） · 联通 177（丢包 31%） · 移动 187（丢包 15%） ms | 电信 163 · 联通 4837 · 移动 CMIN2 | 有货 | 191.223.210.210 |
-| [V.PS](https://vps.appsail.dev/vpshosting/) | HKG Starter（Cloud KVM） | 中国香港 | 普通线路 | 2 核 / 1G / 20GB SSD | 1Gbps / 1TB | $7.43 | 电信 338 · 联通 252（丢包 24%） · 移动 76 ms | 电信 349（丢包 10%） · 联通 289（丢包 28%） · 移动 101（丢包 17%） ms | 电信 163 · 联通 4837 · 移动 CMI | 有货 | 45.125.0.9 |
+| [V.PS](https://vps.appsail.dev/vpshosting/) | HKG Starter（Cloud KVM） | 中国香港 | 普通线路 | 2 核 / 1G / 20GB SSD | 1Gbps / 1TB | $7.42 | 电信 338 · 联通 252（丢包 24%） · 移动 76 ms | 电信 349（丢包 10%） · 联通 289（丢包 28%） · 移动 101（丢包 17%） ms | 电信 163 · 联通 4837 · 移动 CMI | 有货 | 45.125.0.9 |
 | [莱卡云](https://vps.appsail.dev/lcayun/) | 中国香港 三网直连 特惠云 2 核 2G | 中国香港 | 普通线路（三网优化） | 2 核 / 2G / 50GB | 20Mbps / 500GB | $4.47 | — | — | — | 有货 | — |
 | [莱卡云](https://vps.appsail.dev/lcayun/) | 中国香港 CN2 年付特惠 8 核 8G | 中国香港 | CN2 | 8 核 / 8G / 100GB | 20Mbps / 500GB | $12.41 | — | — | — | 有货 | — |
 | [华纳云](https://vps.appsail.dev/hncloud/) | 香港轻量云 1C1G 200M | 中国香港 | CN2, CMIN2 | 1 核 / 1G / 50GB | 200Mbps（独享） / 800GB（双向） | $13.11 | 电信 35 · 联通 30 · 移动 33 ms | 电信 29 · 联通 37 · 移动 41 ms | 电信 CN2 · 联通 4837 · 移动 CMIN2 | 缺货 | 200.222.229.254 |
 | [华纳云](https://vps.appsail.dev/hncloud/) | 香港轻量云 4C8G 200M | 中国香港 | CN2, CMIN2 | 4 核 / 8G / 50GB | 200Mbps（独享） / 1600GB（双向） | $51.68 | 电信 35 · 联通 30 · 移动 33 ms | 电信 29 · 联通 37 · 移动 41 ms | 电信 CN2 · 联通 4837 · 移动 CMIN2 | 缺货 | 200.222.229.254 |
 | [Jtti](https://vps.appsail.dev/jtti/) | HK CLOUD 1C1G 月付 | 中国香港 | CN2 GIA（三网优化） | 1 核 / 1G / 50GB | 2Mbps / 不限流量 | $9.97 | 电信 35 · 联通 36 · 移动 35 ms | 电信 39 · 联通 43 · 移动 31 ms | 电信 CN2 · 联通 4837 · 移动 CMIN2 | 缺货 | 177.4.8.254 |
 | [Jtti](https://vps.appsail.dev/jtti/) | HK CLOUD 4C8G 月付 | 中国香港 | CN2 GIA（三网优化） | 4 核 / 8G / 50GB | 5Mbps / 不限流量 | $52.56 | 电信 35 · 联通 36 · 移动 35 ms | 电信 39 · 联通 43 · 移动 31 ms | 电信 CN2 · 联通 4837 · 移动 CMIN2 | 缺货 | 177.4.8.254 |
-| [V.PS](https://vps.appsail.dev/vpshosting/) | HKG Premium（Cloud KVM） | 中国香港 | 普通线路 | 8 核 / 8G / 80GB SSD | 1Gbps / 8TB | $21.32 | 电信 338 · 联通 252（丢包 24%） · 移动 76 ms | 电信 349（丢包 10%） · 联通 289（丢包 28%） · 移动 101（丢包 17%） ms | 电信 163 · 联通 4837 · 移动 CMI | 缺货 | 45.125.0.9 |
+| [V.PS](https://vps.appsail.dev/vpshosting/) | HKG Premium（Cloud KVM） | 中国香港 | 普通线路 | 8 核 / 8G / 80GB SSD | 1Gbps / 8TB | $21.31 | 电信 338 · 联通 252（丢包 24%） · 移动 76 ms | 电信 349（丢包 10%） · 联通 289（丢包 28%） · 移动 101（丢包 17%） ms | 电信 163 · 联通 4837 · 移动 CMI | 缺货 | 45.125.0.9 |
 
 ## More Benchmarks & Interactive Filters
 
