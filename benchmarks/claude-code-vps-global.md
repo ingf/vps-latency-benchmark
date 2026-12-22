@@ -1,6 +1,6 @@
 # Best VPS for Claude Code: 8GB Plans & 8-City Measured Latency Benchmark
 
-> Updated: 2026-12-21 · Full guide & setup checklist: [https://vps.appsail.dev/en/guide/claude-code-vps/](https://vps.appsail.dev/en/guide/claude-code-vps/)
+> Updated: 2026-12-22 · Full guide & setup checklist: [https://vps.appsail.dev/en/guide/claude-code-vps/](https://vps.appsail.dev/en/guide/claude-code-vps/)
 
 *Scope: Readers outside mainland China, Hong Kong, and Macau. For China/HK/Macau evening-peak routing, see [claude-code-vps-china.md](./claude-code-vps-china.md).*
 

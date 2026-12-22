@@ -1,7 +1,7 @@
 {
   "source": "https://vps.appsail.dev/data/vendors.json",
   "source_en": "https://vps.appsail.dev/en/data/vendors.json",
-  "latest_verified_date": "2026-12-21",
+  "latest_verified_date": "2026-12-22",
   "vendor_count": 14,
   "plan_count": 115,
   "methodology": {
@@ -113,7 +113,7 @@
           "claude": "支持",
           "claude_en": "Supported",
           "in_stock": true,
-          "verified_date": "2026-12-21",
+          "verified_date": "2026-12-22",
           "test_ip": "72.61.127.234",
           "test_ip_region": "马来西亚",
           "test_ip_region_en": "Malaysia",
@@ -1128,7 +1128,7 @@
           "claude": "支持",
           "claude_en": "Supported",
           "in_stock": true,
-          "verified_date": "2026-12-21",
+          "verified_date": "2026-12-22",
           "test_ip": "107.174.51.158",
           "test_ip_region": null,
           "test_ip_region_en": null,
@@ -1290,7 +1290,7 @@
           "claude": "支持",
           "claude_en": "Supported",
           "in_stock": true,
-          "verified_date": "2026-12-21",
+          "verified_date": "2026-12-22",
           "test_ip": "104.243.25.20",
           "test_ip_region": "美国",
           "test_ip_region_en": "United States",
@@ -1415,7 +1415,7 @@
           "claude": "支持",
           "claude_en": "Supported",
           "in_stock": true,
-          "verified_date": "2026-12-21",
+          "verified_date": "2026-12-22",
           "test_ip": "199.19.111.64",
           "test_ip_region": null,
           "test_ip_region_en": null,
@@ -1541,7 +1541,7 @@
           "claude": "支持",
           "claude_en": "Supported",
           "in_stock": true,
-          "verified_date": "2026-12-21",
+          "verified_date": "2026-12-22",
           "test_ip": "104.194.81.92",
           "test_ip_region": null,
           "test_ip_region_en": null,
@@ -1666,7 +1666,7 @@
           "claude": "支持",
           "claude_en": "Supported",
           "in_stock": true,
-          "verified_date": "2026-12-21",
+          "verified_date": "2026-12-22",
           "test_ip": "212.50.253.232",
           "test_ip_region": null,
           "test_ip_region_en": null,
@@ -1791,7 +1791,7 @@
           "claude": "支持",
           "claude_en": "Supported",
           "in_stock": false,
-          "verified_date": "2026-12-21",
+          "verified_date": "2026-12-22",
           "test_ip": "199.19.111.64",
           "test_ip_region": null,
           "test_ip_region_en": null,
@@ -1917,7 +1917,7 @@
           "claude": "支持",
           "claude_en": "Supported",
           "in_stock": false,
-          "verified_date": "2026-12-21",
+          "verified_date": "2026-12-22",
           "test_ip": "104.194.81.92",
           "test_ip_region": null,
           "test_ip_region_en": null,
@@ -2042,7 +2042,7 @@
           "claude": "支持",
           "claude_en": "Supported",
           "in_stock": true,
-          "verified_date": "2026-12-21",
+          "verified_date": "2026-12-22",
           "test_ip": "212.50.253.232",
           "test_ip_region": null,
           "test_ip_region_en": null,
@@ -2167,7 +2167,7 @@
           "claude": "支持",
           "claude_en": "Supported",
           "in_stock": true,
-          "verified_date": "2026-12-21",
+          "verified_date": "2026-12-22",
           "test_ip": null,
           "test_ip_region": null,
           "test_ip_region_en": null,
@@ -2242,7 +2242,7 @@
           "claude": "支持",
           "claude_en": "Supported",
           "in_stock": true,
-          "verified_date": "2026-12-21",
+          "verified_date": "2026-12-22",
           "test_ip": "103.253.144.208",
           "test_ip_region": "新加坡",
           "test_ip_region_en": "Singapore",
@@ -2698,17 +2698,17 @@
           "claude": "不支持",
           "claude_en": "Not supported",
           "in_stock": true,
-          "verified_date": "2026-12-21",
+          "verified_date": "2026-12-22",
           "test_ip": "103.116.247.171",
           "test_ip_region": null,
           "test_ip_region_en": null,
           "cn_ping": {
-            "ms": 39,
+            "ms": 37,
             "loss": 0,
-            "date": "2026-12-08",
+            "date": "2026-12-22",
             "isp": {
               "电信": {
-                "ms": 36,
+                "ms": 34,
                 "loss": 0
               },
               "联通": {
@@ -2716,7 +2716,7 @@
                 "loss": 0
               },
               "移动": {
-                "ms": 45,
+                "ms": 42,
                 "loss": 0
               }
             }
@@ -2823,21 +2823,21 @@
           "claude": "不支持",
           "claude_en": "Not supported",
           "in_stock": true,
-          "verified_date": "2026-12-21",
+          "verified_date": "2026-12-22",
           "test_ip": "1.32.228.113",
           "test_ip_region": null,
           "test_ip_region_en": null,
           "cn_ping": {
             "ms": 38,
             "loss": 0,
-            "date": "2026-12-08",
+            "date": "2026-12-22",
             "isp": {
               "电信": {
-                "ms": 38,
+                "ms": 36,
                 "loss": 0
               },
               "联通": {
-                "ms": 34,
+                "ms": 37,
                 "loss": 0
               },
               "移动": {
@@ -2945,17 +2945,17 @@
           "claude": "支持",
           "claude_en": "Supported",
           "in_stock": true,
-          "verified_date": "2026-12-21",
+          "verified_date": "2026-12-22",
           "test_ip": "64.83.35.136",
           "test_ip_region": null,
           "test_ip_region_en": null,
           "cn_ping": {
-            "ms": 63,
+            "ms": 62,
             "loss": 0,
-            "date": "2026-12-08",
+            "date": "2026-12-22",
             "isp": {
               "电信": {
-                "ms": 59,
+                "ms": 54,
                 "loss": 0
               },
               "联通": {
@@ -2963,7 +2963,7 @@
                 "loss": 0
               },
               "移动": {
-                "ms": 69,
+                "ms": 72,
                 "loss": 0
               }
             }
@@ -3070,17 +3070,17 @@
           "claude": "支持",
           "claude_en": "Supported",
           "in_stock": true,
-          "verified_date": "2026-12-21",
+          "verified_date": "2026-12-22",
           "test_ip": "64.83.35.136",
           "test_ip_region": null,
           "test_ip_region_en": null,
           "cn_ping": {
-            "ms": 63,
+            "ms": 62,
             "loss": 0,
-            "date": "2026-12-08",
+            "date": "2026-12-22",
             "isp": {
               "电信": {
-                "ms": 59,
+                "ms": 54,
                 "loss": 0
               },
               "联通": {
@@ -3088,7 +3088,7 @@
                 "loss": 0
               },
               "移动": {
-                "ms": 69,
+                "ms": 72,
                 "loss": 0
               }
             }
@@ -3195,21 +3195,21 @@
           "claude": "不支持",
           "claude_en": "Not supported",
           "in_stock": true,
-          "verified_date": "2026-12-21",
+          "verified_date": "2026-12-22",
           "test_ip": "1.32.228.113",
           "test_ip_region": null,
           "test_ip_region_en": null,
           "cn_ping": {
             "ms": 38,
             "loss": 0,
-            "date": "2026-12-08",
+            "date": "2026-12-22",
             "isp": {
               "电信": {
-                "ms": 38,
+                "ms": 36,
                 "loss": 0
               },
               "联通": {
-                "ms": 34,
+                "ms": 37,
                 "loss": 0
               },
               "移动": {
@@ -3317,14 +3317,14 @@
           "claude": "支持",
           "claude_en": "Supported",
           "in_stock": true,
-          "verified_date": "2026-12-21",
+          "verified_date": "2026-12-22",
           "test_ip": "61.111.252.20",
           "test_ip_region": null,
           "test_ip_region_en": null,
           "cn_ping": {
             "ms": null,
             "loss": 100,
-            "date": "2026-12-08",
+            "date": "2026-12-22",
             "dead": true
           },
           "cn_peak": {
@@ -3416,14 +3416,14 @@
           "claude": "支持",
           "claude_en": "Supported",
           "in_stock": true,
-          "verified_date": "2026-12-21",
+          "verified_date": "2026-12-22",
           "test_ip": "61.111.252.20",
           "test_ip_region": null,
           "test_ip_region_en": null,
           "cn_ping": {
             "ms": null,
             "loss": 100,
-            "date": "2026-12-08",
+            "date": "2026-12-22",
             "dead": true
           },
           "cn_peak": {
@@ -3515,28 +3515,15 @@
           "claude": "支持",
           "claude_en": "Supported",
           "in_stock": true,
-          "verified_date": "2026-12-21",
+          "verified_date": "2026-12-22",
           "test_ip": "103.177.33.88",
           "test_ip_region": null,
           "test_ip_region_en": null,
           "cn_ping": {
-            "ms": 115,
-            "loss": 0,
-            "date": "2026-12-08",
-            "isp": {
-              "电信": {
-                "ms": 57,
-                "loss": 0
-              },
-              "联通": {
-                "ms": 216,
-                "loss": 0
-              },
-              "移动": {
-                "ms": 66,
-                "loss": 0
-              }
-            }
+            "ms": null,
+            "loss": 100,
+            "date": "2026-12-22",
+            "dead": true
           },
           "cn_peak": {
             "ms": null,
@@ -3624,28 +3611,15 @@
           "claude": "支持",
           "claude_en": "Supported",
           "in_stock": true,
-          "verified_date": "2026-12-21",
+          "verified_date": "2026-12-22",
           "test_ip": "103.177.33.88",
           "test_ip_region": null,
           "test_ip_region_en": null,
           "cn_ping": {
-            "ms": 115,
-            "loss": 0,
-            "date": "2026-12-08",
-            "isp": {
-              "电信": {
-                "ms": 57,
-                "loss": 0
-              },
-              "联通": {
-                "ms": 216,
-                "loss": 0
-              },
-              "移动": {
-                "ms": 66,
-                "loss": 0
-              }
-            }
+            "ms": null,
+            "loss": 100,
+            "date": "2026-12-22",
+            "dead": true
           },
           "cn_peak": {
             "ms": null,
@@ -3733,25 +3707,25 @@
           "claude": "支持",
           "claude_en": "Supported",
           "in_stock": true,
-          "verified_date": "2026-12-21",
+          "verified_date": "2026-12-22",
           "test_ip": "162.4.172.38",
           "test_ip_region": null,
           "test_ip_region_en": null,
           "cn_ping": {
-            "ms": 119,
+            "ms": 210,
             "loss": 0,
-            "date": "2026-12-08",
+            "date": "2026-12-22",
             "isp": {
               "电信": {
-                "ms": 69,
+                "ms": 222,
                 "loss": 0
               },
               "联通": {
-                "ms": 203,
+                "ms": 295,
                 "loss": 0
               },
               "移动": {
-                "ms": 79,
+                "ms": 105,
                 "loss": 0
               }
             }
@@ -3858,25 +3832,25 @@
           "claude": "支持",
           "claude_en": "Supported",
           "in_stock": true,
-          "verified_date": "2026-12-21",
+          "verified_date": "2026-12-22",
           "test_ip": "162.4.172.38",
           "test_ip_region": null,
           "test_ip_region_en": null,
           "cn_ping": {
-            "ms": 119,
+            "ms": 210,
             "loss": 0,
-            "date": "2026-12-08",
+            "date": "2026-12-22",
             "isp": {
               "电信": {
-                "ms": 69,
+                "ms": 222,
                 "loss": 0
               },
               "联通": {
-                "ms": 203,
+                "ms": 295,
                 "loss": 0
               },
               "移动": {
-                "ms": 79,
+                "ms": 105,
                 "loss": 0
               }
             }
@@ -3983,26 +3957,26 @@
           "claude": "支持",
           "claude_en": "Supported",
           "in_stock": true,
-          "verified_date": "2026-12-21",
+          "verified_date": "2026-12-22",
           "test_ip": "115.132.120.73",
           "test_ip_region": null,
           "test_ip_region_en": null,
           "cn_ping": {
-            "ms": 279,
-            "loss": 0,
-            "date": "2026-12-08",
+            "ms": 301,
+            "loss": 16,
+            "date": "2026-12-22",
             "isp": {
               "电信": {
-                "ms": 386,
-                "loss": 0
+                "ms": 400,
+                "loss": 10
               },
               "联通": {
-                "ms": 364,
-                "loss": 0
+                "ms": 366,
+                "loss": 17
               },
               "移动": {
-                "ms": 96,
-                "loss": 0
+                "ms": 102,
+                "loss": 20
               }
             }
           },
@@ -4108,26 +4082,26 @@
           "claude": "支持",
           "claude_en": "Supported",
           "in_stock": true,
-          "verified_date": "2026-12-21",
+          "verified_date": "2026-12-22",
           "test_ip": "115.132.120.73",
           "test_ip_region": null,
           "test_ip_region_en": null,
           "cn_ping": {
-            "ms": 279,
-            "loss": 0,
-            "date": "2026-12-08",
+            "ms": 301,
+            "loss": 16,
+            "date": "2026-12-22",
             "isp": {
               "电信": {
-                "ms": 386,
-                "loss": 0
+                "ms": 400,
+                "loss": 10
               },
               "联通": {
-                "ms": 364,
-                "loss": 0
+                "ms": 366,
+                "loss": 17
               },
               "移动": {
-                "ms": 96,
-                "loss": 0
+                "ms": 102,
+                "loss": 20
               }
             }
           },
@@ -4233,25 +4207,25 @@
           "claude": "支持",
           "claude_en": "Supported",
           "in_stock": true,
-          "verified_date": "2026-12-21",
+          "verified_date": "2026-12-22",
           "test_ip": "154.201.77.197",
           "test_ip_region": null,
           "test_ip_region_en": null,
           "cn_ping": {
-            "ms": 162,
+            "ms": 164,
             "loss": 0,
-            "date": "2026-12-08",
+            "date": "2026-12-22",
             "isp": {
               "电信": {
-                "ms": 156,
+                "ms": 151,
                 "loss": 0
               },
               "联通": {
-                "ms": 175,
+                "ms": 183,
                 "loss": 0
               },
               "移动": {
-                "ms": 153,
+                "ms": 157,
                 "loss": 0
               }
             }
@@ -4358,25 +4332,25 @@
           "claude": "支持",
           "claude_en": "Supported",
           "in_stock": true,
-          "verified_date": "2026-12-21",
+          "verified_date": "2026-12-22",
           "test_ip": "154.201.77.197",
           "test_ip_region": null,
           "test_ip_region_en": null,
           "cn_ping": {
-            "ms": 162,
+            "ms": 164,
             "loss": 0,
-            "date": "2026-12-08",
+            "date": "2026-12-22",
             "isp": {
               "电信": {
-                "ms": 156,
+                "ms": 151,
                 "loss": 0
               },
               "联通": {
-                "ms": 175,
+                "ms": 183,
                 "loss": 0
               },
               "移动": {
-                "ms": 153,
+                "ms": 157,
                 "loss": 0
               }
             }
@@ -4483,7 +4457,7 @@
           "claude": "不支持",
           "claude_en": "Not supported",
           "in_stock": true,
-          "verified_date": "2026-12-21",
+          "verified_date": "2026-12-22",
           "test_ip": null,
           "test_ip_region": null,
           "test_ip_region_en": null,
@@ -4521,7 +4495,7 @@
           "claude": "支持",
           "claude_en": "Supported",
           "in_stock": true,
-          "verified_date": "2026-12-21",
+          "verified_date": "2026-12-22",
           "test_ip": null,
           "test_ip_region": null,
           "test_ip_region_en": null,
@@ -4559,7 +4533,7 @@
           "claude": "支持",
           "claude_en": "Supported",
           "in_stock": true,
-          "verified_date": "2026-12-21",
+          "verified_date": "2026-12-22",
           "test_ip": null,
           "test_ip_region": null,
           "test_ip_region_en": null,
@@ -4597,7 +4571,7 @@
           "claude": "不支持",
           "claude_en": "Not supported",
           "in_stock": true,
-          "verified_date": "2026-12-21",
+          "verified_date": "2026-12-22",
           "test_ip": null,
           "test_ip_region": null,
           "test_ip_region_en": null,
@@ -4654,7 +4628,7 @@
           "claude": "支持",
           "claude_en": "Supported",
           "in_stock": true,
-          "verified_date": "2026-11-22",
+          "verified_date": "2026-12-22",
           "test_ip": "154.40.38.1",
           "test_ip_region": null,
           "test_ip_region_en": null,
@@ -4779,7 +4753,7 @@
           "claude": "支持",
           "claude_en": "Supported",
           "in_stock": true,
-          "verified_date": "2026-11-22",
+          "verified_date": "2026-12-22",
           "test_ip": "154.12.37.90",
           "test_ip_region": null,
           "test_ip_region_en": null,
@@ -4904,7 +4878,7 @@
           "claude": "支持",
           "claude_en": "Supported",
           "in_stock": false,
-          "verified_date": "2026-12-21",
+          "verified_date": "2026-12-22",
           "test_ip": "154.64.225.196",
           "test_ip_region": null,
           "test_ip_region_en": null,
@@ -5029,7 +5003,7 @@
           "claude": "支持",
           "claude_en": "Supported",
           "in_stock": true,
-          "verified_date": "2026-11-22",
+          "verified_date": "2026-12-22",
           "test_ip": "154.40.38.1",
           "test_ip_region": null,
           "test_ip_region_en": null,
@@ -5154,7 +5128,7 @@
           "claude": "支持",
           "claude_en": "Supported",
           "in_stock": true,
-          "verified_date": "2026-11-22",
+          "verified_date": "2026-12-22",
           "test_ip": "154.12.37.90",
           "test_ip_region": null,
           "test_ip_region_en": null,
@@ -5279,7 +5253,7 @@
           "claude": "支持",
           "claude_en": "Supported",
           "in_stock": false,
-          "verified_date": "2026-12-21",
+          "verified_date": "2026-12-22",
           "test_ip": "154.64.225.196",
           "test_ip_region": null,
           "test_ip_region_en": null,
@@ -5404,7 +5378,7 @@
           "claude": "不支持",
           "claude_en": "Not supported",
           "in_stock": true,
-          "verified_date": "2026-12-18",
+          "verified_date": "2026-12-22",
           "test_ip": "154.64.248.192",
           "test_ip_region": null,
           "test_ip_region_en": null,
@@ -5529,7 +5503,7 @@
           "claude": "支持",
           "claude_en": "Supported",
           "in_stock": true,
-          "verified_date": "2026-12-18",
+          "verified_date": "2026-12-22",
           "test_ip": "154.64.225.2",
           "test_ip_region": null,
           "test_ip_region_en": null,
@@ -5675,7 +5649,7 @@
           "claude": "支持",
           "claude_en": "Supported",
           "in_stock": false,
-          "verified_date": "2026-12-21",
+          "verified_date": "2026-12-22",
           "test_ip": "154.17.2.12",
           "test_ip_region": null,
           "test_ip_region_en": null,
@@ -5800,7 +5774,7 @@
           "claude": "支持",
           "claude_en": "Supported",
           "in_stock": false,
-          "verified_date": "2026-12-21",
+          "verified_date": "2026-12-22",
           "test_ip": "154.17.2.12",
           "test_ip_region": null,
           "test_ip_region_en": null,
@@ -5925,7 +5899,7 @@
           "claude": "支持",
           "claude_en": "Supported",
           "in_stock": false,
-          "verified_date": "2026-12-21",
+          "verified_date": "2026-12-22",
           "test_ip": "154.17.226.2",
           "test_ip_region": null,
           "test_ip_region_en": null,
@@ -6050,7 +6024,7 @@
           "claude": "支持",
           "claude_en": "Supported",
           "in_stock": false,
-          "verified_date": "2026-12-21",
+          "verified_date": "2026-12-22",
           "test_ip": "154.17.226.2",
           "test_ip_region": null,
           "test_ip_region_en": null,
@@ -6175,7 +6149,7 @@
           "claude": "支持",
           "claude_en": "Supported",
           "in_stock": false,
-          "verified_date": "2026-12-21",
+          "verified_date": "2026-12-22",
           "test_ip": null,
           "test_ip_region": null,
           "test_ip_region_en": null,
@@ -6213,7 +6187,7 @@
           "claude": "支持",
           "claude_en": "Supported",
           "in_stock": false,
-          "verified_date": "2026-12-21",
+          "verified_date": "2026-12-22",
           "test_ip": "191.222.210.210",
           "test_ip_region": null,
           "test_ip_region_en": null,
@@ -6335,7 +6309,7 @@
           "claude": "支持",
           "claude_en": "Supported",
           "in_stock": false,
-          "verified_date": "2026-12-21",
+          "verified_date": "2026-12-22",
           "test_ip": "191.222.210.210",
           "test_ip_region": null,
           "test_ip_region_en": null,
@@ -6457,7 +6431,7 @@
           "claude": "不支持",
           "claude_en": "Not supported",
           "in_stock": true,
-          "verified_date": "2026-12-21",
+          "verified_date": "2026-12-22",
           "test_ip": "103.117.100.20",
           "test_ip_region": null,
           "test_ip_region_en": null,
@@ -6579,7 +6553,7 @@
           "claude": "不支持",
           "claude_en": "Not supported",
           "in_stock": true,
-          "verified_date": "2026-12-21",
+          "verified_date": "2026-12-22",
           "test_ip": "103.117.100.20",
           "test_ip_region": null,
           "test_ip_region_en": null,
@@ -6701,7 +6675,7 @@
           "claude": "不支持",
           "claude_en": "Not supported",
           "in_stock": true,
-          "verified_date": "2026-12-21",
+          "verified_date": "2026-12-22",
           "test_ip": "191.223.210.210",
           "test_ip_region": null,
           "test_ip_region_en": null,
@@ -6826,7 +6800,7 @@
           "claude": "不支持",
           "claude_en": "Not supported",
           "in_stock": true,
-          "verified_date": "2026-12-21",
+          "verified_date": "2026-12-22",
           "test_ip": "191.223.210.210",
           "test_ip_region": null,
           "test_ip_region_en": null,
@@ -6984,7 +6958,7 @@
           "claude": "支持",
           "claude_en": "Supported",
           "in_stock": true,
-          "verified_date": "2026-12-21",
+          "verified_date": "2026-12-22",
           "test_ip": "38.46.155.1",
           "test_ip_region": null,
           "test_ip_region_en": null,
@@ -7041,33 +7015,33 @@
             }
           },
           "geo_ping": {
-            "date": "2026-12-08",
+            "date": "2026-12-22",
             "LAX": {
               "ms": 69,
               "loss": 0
             },
             "NYC": {
-              "ms": 2,
+              "ms": 3,
               "loss": 0
             },
             "GRU": {
-              "ms": 111,
+              "ms": 120,
               "loss": 0
             },
             "LON": {
-              "ms": 72,
+              "ms": 73,
               "loss": 0
             },
             "FRA": {
-              "ms": 133,
+              "ms": 125,
               "loss": 0
             },
             "TYO": {
-              "ms": 163,
+              "ms": 160,
               "loss": 0
             },
             "TPE": {
-              "ms": 195,
+              "ms": 211,
               "loss": 0
             },
             "SYD": {
@@ -7137,41 +7111,41 @@
                 }
               },
               "geo_ping": {
-                "date": "2026-12-08",
+                "date": "2026-12-22",
                 "LAX": {
-                  "ms": 64,
+                  "ms": 60,
                   "loss": 0
                 },
                 "NYC": {
-                  "ms": 30,
-                  "loss": 17
+                  "ms": 29,
+                  "loss": 0
                 },
                 "GRU": {
-                  "ms": 126,
+                  "ms": 141,
                   "loss": 0
                 },
                 "LON": {
-                  "ms": 88,
-                  "loss": 17
+                  "ms": 96,
+                  "loss": 33
                 },
                 "FRA": {
-                  "ms": 99,
+                  "ms": 137,
                   "loss": 0
                 },
                 "TYO": {
-                  "ms": 146,
+                  "ms": 151,
                   "loss": 0
                 },
                 "TPE": {
-                  "ms": 201,
+                  "ms": 196,
                   "loss": 0
                 },
                 "SYD": {
-                  "ms": 183,
+                  "ms": 191,
                   "loss": 0
                 },
                 "HKG": {
-                  "ms": 189,
+                  "ms": 205,
                   "loss": 0
                 }
               }
@@ -7207,7 +7181,7 @@
           "claude": "支持",
           "claude_en": "Supported",
           "in_stock": false,
-          "verified_date": "2026-12-21",
+          "verified_date": "2026-12-22",
           "test_ip": "172.247.109.1",
           "test_ip_region": null,
           "test_ip_region_en": null,
@@ -7264,41 +7238,41 @@
             }
           },
           "geo_ping": {
-            "date": "2026-12-08",
+            "date": "2026-12-22",
             "LAX": {
-              "ms": 1,
+              "ms": 3,
               "loss": 0
             },
             "NYC": {
-              "ms": 75,
+              "ms": 76,
               "loss": 0
             },
             "GRU": {
-              "ms": 168,
+              "ms": 169,
               "loss": 0
             },
             "LON": {
-              "ms": 132,
+              "ms": 138,
               "loss": 0
             },
             "FRA": {
-              "ms": 141,
+              "ms": 142,
               "loss": 0
             },
             "TYO": {
-              "ms": 111,
+              "ms": 108,
               "loss": 0
             },
             "TPE": {
-              "ms": 146,
+              "ms": 142,
               "loss": 0
             },
             "SYD": {
-              "ms": 146,
+              "ms": 140,
               "loss": 0
             },
             "HKG": {
-              "ms": 174,
+              "ms": 155,
               "loss": 0
             }
           }
@@ -7332,7 +7306,7 @@
           "claude": "支持",
           "claude_en": "Supported",
           "in_stock": false,
-          "verified_date": "2026-12-21",
+          "verified_date": "2026-12-22",
           "test_ip": "172.247.109.1",
           "test_ip_region": null,
           "test_ip_region_en": null,
@@ -7389,41 +7363,41 @@
             }
           },
           "geo_ping": {
-            "date": "2026-12-08",
+            "date": "2026-12-22",
             "LAX": {
-              "ms": 1,
+              "ms": 3,
               "loss": 0
             },
             "NYC": {
-              "ms": 75,
+              "ms": 76,
               "loss": 0
             },
             "GRU": {
-              "ms": 168,
+              "ms": 169,
               "loss": 0
             },
             "LON": {
-              "ms": 132,
+              "ms": 138,
               "loss": 0
             },
             "FRA": {
-              "ms": 141,
+              "ms": 142,
               "loss": 0
             },
             "TYO": {
-              "ms": 111,
+              "ms": 108,
               "loss": 0
             },
             "TPE": {
-              "ms": 146,
+              "ms": 142,
               "loss": 0
             },
             "SYD": {
-              "ms": 146,
+              "ms": 140,
               "loss": 0
             },
             "HKG": {
-              "ms": 174,
+              "ms": 155,
               "loss": 0
             }
           }
@@ -7514,41 +7488,41 @@
             }
           },
           "geo_ping": {
-            "date": "2026-12-08",
+            "date": "2026-12-22",
             "LAX": {
-              "ms": 6,
+              "ms": 4,
               "loss": 0
             },
             "NYC": {
-              "ms": 73,
+              "ms": 66,
               "loss": 0
             },
             "GRU": {
-              "ms": 180,
+              "ms": 181,
               "loss": 0
             },
             "LON": {
-              "ms": 140,
-              "loss": 0
-            },
-            "FRA": {
               "ms": 143,
               "loss": 0
             },
+            "FRA": {
+              "ms": 146,
+              "loss": 0
+            },
             "TYO": {
-              "ms": 117,
+              "ms": 119,
               "loss": 0
             },
             "TPE": {
-              "ms": 196,
+              "ms": 191,
               "loss": 0
             },
             "SYD": {
-              "ms": 153,
+              "ms": 163,
               "loss": 0
             },
             "HKG": {
-              "ms": 160,
+              "ms": 152,
               "loss": 0
             }
           }
@@ -7582,7 +7556,7 @@
           "claude": "支持",
           "claude_en": "Supported",
           "in_stock": true,
-          "verified_date": "2026-12-21",
+          "verified_date": "2026-12-22",
           "test_ip": "154.29.156.8",
           "test_ip_region": null,
           "test_ip_region_en": null,
@@ -7639,41 +7613,41 @@
             }
           },
           "geo_ping": {
-            "date": "2026-12-08",
+            "date": "2026-12-22",
             "LAX": {
               "ms": 1,
               "loss": 0
             },
             "NYC": {
-              "ms": 67,
+              "ms": 63,
               "loss": 0
             },
             "GRU": {
-              "ms": 169,
+              "ms": 177,
               "loss": 0
             },
             "LON": {
-              "ms": 138,
+              "ms": 135,
               "loss": 0
             },
             "FRA": {
-              "ms": 150,
+              "ms": 177,
               "loss": 0
             },
             "TYO": {
-              "ms": 109,
+              "ms": 108,
               "loss": 0
             },
             "TPE": {
-              "ms": 182,
+              "ms": 148,
               "loss": 0
             },
             "SYD": {
-              "ms": 150,
+              "ms": 151,
               "loss": 0
             },
             "HKG": {
-              "ms": 154,
+              "ms": 149,
               "loss": 0
             }
           }
@@ -7707,7 +7681,7 @@
           "claude": "支持",
           "claude_en": "Supported",
           "in_stock": true,
-          "verified_date": "2026-12-21",
+          "verified_date": "2026-12-22",
           "test_ip": "38.46.155.1",
           "test_ip_region": null,
           "test_ip_region_en": null,
@@ -7764,33 +7738,33 @@
             }
           },
           "geo_ping": {
-            "date": "2026-12-08",
+            "date": "2026-12-22",
             "LAX": {
               "ms": 69,
               "loss": 0
             },
             "NYC": {
-              "ms": 2,
+              "ms": 3,
               "loss": 0
             },
             "GRU": {
-              "ms": 111,
+              "ms": 120,
               "loss": 0
             },
             "LON": {
-              "ms": 72,
+              "ms": 73,
               "loss": 0
             },
             "FRA": {
-              "ms": 133,
+              "ms": 125,
               "loss": 0
             },
             "TYO": {
-              "ms": 163,
+              "ms": 160,
               "loss": 0
             },
             "TPE": {
-              "ms": 195,
+              "ms": 211,
               "loss": 0
             },
             "SYD": {
@@ -7860,41 +7834,41 @@
                 }
               },
               "geo_ping": {
-                "date": "2026-12-08",
+                "date": "2026-12-22",
                 "LAX": {
-                  "ms": 64,
+                  "ms": 60,
                   "loss": 0
                 },
                 "NYC": {
-                  "ms": 30,
-                  "loss": 17
+                  "ms": 29,
+                  "loss": 0
                 },
                 "GRU": {
-                  "ms": 126,
+                  "ms": 141,
                   "loss": 0
                 },
                 "LON": {
-                  "ms": 88,
-                  "loss": 17
+                  "ms": 96,
+                  "loss": 33
                 },
                 "FRA": {
-                  "ms": 99,
+                  "ms": 137,
                   "loss": 0
                 },
                 "TYO": {
-                  "ms": 146,
+                  "ms": 151,
                   "loss": 0
                 },
                 "TPE": {
-                  "ms": 201,
+                  "ms": 196,
                   "loss": 0
                 },
                 "SYD": {
-                  "ms": 183,
+                  "ms": 191,
                   "loss": 0
                 },
                 "HKG": {
-                  "ms": 189,
+                  "ms": 205,
                   "loss": 0
                 }
               }
@@ -7930,7 +7904,7 @@
           "claude": "不支持",
           "claude_en": "Not supported",
           "in_stock": true,
-          "verified_date": "2026-12-21",
+          "verified_date": "2026-12-22",
           "test_ip": "154.44.27.223",
           "test_ip_region": null,
           "test_ip_region_en": null,
@@ -7984,9 +7958,9 @@
             }
           },
           "geo_ping": {
-            "date": "2026-12-08",
+            "date": "2026-12-22",
             "LAX": {
-              "ms": 205,
+              "ms": 175,
               "loss": 0
             },
             "NYC": {
@@ -7994,15 +7968,15 @@
               "loss": 0
             },
             "GRU": {
-              "ms": 320,
+              "ms": 326,
               "loss": 0
             },
             "LON": {
-              "ms": 258,
+              "ms": 185,
               "loss": 0
             },
             "FRA": {
-              "ms": 222,
+              "ms": 208,
               "loss": 0
             },
             "TYO": {
@@ -8010,15 +7984,15 @@
               "loss": 0
             },
             "TPE": {
-              "ms": 38,
+              "ms": 20,
               "loss": 0
             },
             "SYD": {
-              "ms": 134,
+              "ms": 131,
               "loss": 0
             },
             "HKG": {
-              "ms": 16,
+              "ms": 2,
               "loss": 0
             }
           }
@@ -8052,7 +8026,7 @@
           "claude": "支持",
           "claude_en": "Supported",
           "in_stock": true,
-          "verified_date": "2026-12-21",
+          "verified_date": "2026-12-22",
           "test_ip": "210.87.110.173",
           "test_ip_region": null,
           "test_ip_region_en": null,
@@ -8109,13 +8083,13 @@
             }
           },
           "geo_ping": {
-            "date": "2026-12-08",
+            "date": "2026-12-22",
             "LAX": {
-              "ms": 188,
+              "ms": 190,
               "loss": 0
             },
             "NYC": {
-              "ms": 221,
+              "ms": 236,
               "loss": 0
             },
             "GRU": {
@@ -8123,11 +8097,11 @@
               "loss": 0
             },
             "LON": {
-              "ms": 154,
+              "ms": 170,
               "loss": 0
             },
             "FRA": {
-              "ms": 153,
+              "ms": 156,
               "loss": 0
             },
             "TYO": {
@@ -8143,7 +8117,7 @@
               "loss": 0
             },
             "HKG": {
-              "ms": 55,
+              "ms": 40,
               "loss": 0
             }
           }
@@ -8177,7 +8151,7 @@
           "claude": "支持",
           "claude_en": "Supported",
           "in_stock": true,
-          "verified_date": "2026-12-21",
+          "verified_date": "2026-12-22",
           "test_ip": "116.206.92.220",
           "test_ip_region": null,
           "test_ip_region_en": null,
@@ -8234,17 +8208,17 @@
             }
           },
           "geo_ping": {
-            "date": "2026-12-08",
+            "date": "2026-12-22",
             "LAX": {
               "ms": 163,
               "loss": 0
             },
             "NYC": {
-              "ms": 170,
+              "ms": 174,
               "loss": 0
             },
             "GRU": {
-              "ms": 270,
+              "ms": 280,
               "loss": 0
             },
             "LON": {
@@ -8252,7 +8226,7 @@
               "loss": 0
             },
             "FRA": {
-              "ms": 247,
+              "ms": 232,
               "loss": 0
             },
             "TYO": {
@@ -8264,11 +8238,11 @@
               "loss": 0
             },
             "SYD": {
-              "ms": 114,
+              "ms": 99,
               "loss": 0
             },
             "HKG": {
-              "ms": 59,
+              "ms": 53,
               "loss": 0
             }
           }
@@ -8302,7 +8276,7 @@
           "claude": "支持",
           "claude_en": "Supported",
           "in_stock": true,
-          "verified_date": "2026-12-21",
+          "verified_date": "2026-12-22",
           "test_ip": "203.227.191.2",
           "test_ip_region": null,
           "test_ip_region_en": null,
@@ -8359,41 +8333,41 @@
             }
           },
           "geo_ping": {
-            "date": "2026-12-08",
+            "date": "2026-12-22",
             "LAX": {
-              "ms": 151,
+              "ms": 150,
               "loss": 0
             },
             "NYC": {
-              "ms": 211,
+              "ms": 207,
               "loss": 0
             },
             "GRU": {
-              "ms": 334,
-              "loss": 0
+              "ms": 350,
+              "loss": 17
             },
             "LON": {
-              "ms": 277,
+              "ms": 283,
               "loss": 0
             },
             "FRA": {
-              "ms": 269,
+              "ms": 274,
               "loss": 0
             },
             "TYO": {
-              "ms": 49,
+              "ms": 32,
               "loss": 0
             },
             "TPE": {
-              "ms": 56,
+              "ms": 69,
               "loss": 0
             },
             "SYD": {
-              "ms": 141,
+              "ms": 138,
               "loss": 0
             },
             "HKG": {
-              "ms": 57,
+              "ms": 37,
               "loss": 0
             }
           }
@@ -8427,7 +8401,7 @@
           "claude": "支持",
           "claude_en": "Supported",
           "in_stock": false,
-          "verified_date": "2026-12-21",
+          "verified_date": "2026-12-22",
           "test_ip": "103.227.224.1",
           "test_ip_region": null,
           "test_ip_region_en": null,
@@ -8481,42 +8455,42 @@
             }
           },
           "geo_ping": {
-            "date": "2026-12-08",
+            "date": "2026-12-22",
             "LAX": {
-              "ms": 214,
-              "loss": 0
+              "ms": 1658,
+              "loss": 50
             },
             "NYC": {
-              "ms": 202,
-              "loss": 0
+              "ms": 1652,
+              "loss": 17
             },
             "GRU": {
-              "ms": 337,
-              "loss": 0
+              "ms": 1331,
+              "loss": 50
             },
             "LON": {
-              "ms": 276,
-              "loss": 0
+              "ms": 2180,
+              "loss": 17
             },
             "FRA": {
-              "ms": 238,
-              "loss": 0
+              "ms": 1715,
+              "loss": 50
             },
             "TYO": {
-              "ms": 50,
-              "loss": 0
+              "ms": null,
+              "loss": 100
             },
             "TPE": {
-              "ms": 8,
-              "loss": 0
+              "ms": 985,
+              "loss": 67
             },
             "SYD": {
-              "ms": 146,
-              "loss": 0
+              "ms": 1611,
+              "loss": 33
             },
             "HKG": {
-              "ms": 48,
-              "loss": 0
+              "ms": 1486,
+              "loss": 50
             }
           }
         },
@@ -8549,7 +8523,7 @@
           "claude": "支持",
           "claude_en": "Supported",
           "in_stock": false,
-          "verified_date": "2026-12-21",
+          "verified_date": "2026-12-22",
           "test_ip": "82.139.234.1",
           "test_ip_region": null,
           "test_ip_region_en": null,
@@ -8606,21 +8580,21 @@
             }
           },
           "geo_ping": {
-            "date": "2026-12-08",
+            "date": "2026-12-22",
             "LAX": {
-              "ms": 120,
+              "ms": 144,
               "loss": 0
             },
             "NYC": {
-              "ms": 86,
+              "ms": 87,
               "loss": 0
             },
             "GRU": {
-              "ms": 200,
+              "ms": 195,
               "loss": 0
             },
             "LON": {
-              "ms": 20,
+              "ms": 18,
               "loss": 0
             },
             "FRA": {
@@ -8628,19 +8602,19 @@
               "loss": 0
             },
             "TYO": {
-              "ms": 257,
+              "ms": 256,
               "loss": 0
             },
             "TPE": {
-              "ms": 234,
+              "ms": 244,
               "loss": 0
             },
             "SYD": {
-              "ms": 247,
+              "ms": 246,
               "loss": 0
             },
             "HKG": {
-              "ms": 199,
+              "ms": 179,
               "loss": 0
             }
           }
@@ -8694,7 +8668,7 @@
           "port_mbps": 1250,
           "traffic": "2TB",
           "traffic_en": "2TB",
-          "price_usd_month": 128.14,
+          "price_usd_month": 128.34,
           "monthly_billing": true,
           "renew_same_price": true,
           "location": "东京",
@@ -8708,7 +8682,7 @@
           "claude": "支持",
           "claude_en": "Supported",
           "in_stock": true,
-          "verified_date": "2026-12-21",
+          "verified_date": "2026-12-22",
           "test_ip": "45.94.40.13",
           "test_ip_region": null,
           "test_ip_region_en": null,
@@ -8733,20 +8707,20 @@
           },
           "cn_peak": {
             "ms": 60,
-            "loss": 4,
-            "date": "2026-12-07",
+            "loss": 0,
+            "date": "2026-12-21",
             "isp": {
               "电信": {
                 "ms": 66,
                 "loss": 0
               },
               "联通": {
-                "ms": 52,
-                "loss": 9
+                "ms": 56,
+                "loss": 0
               },
               "移动": {
-                "ms": 62,
-                "loss": 3
+                "ms": 58,
+                "loss": 0
               }
             }
           },
@@ -8817,7 +8791,7 @@
           "port_mbps": 1000,
           "traffic": "1TB",
           "traffic_en": "1TB",
-          "price_usd_month": 64.04,
+          "price_usd_month": 64.15,
           "monthly_billing": true,
           "renew_same_price": true,
           "location": "东京",
@@ -8831,7 +8805,7 @@
           "claude": "支持",
           "claude_en": "Supported",
           "in_stock": true,
-          "verified_date": "2026-12-21",
+          "verified_date": "2026-12-22",
           "test_ip": "45.94.40.13",
           "test_ip_region": null,
           "test_ip_region_en": null,
@@ -8856,20 +8830,20 @@
           },
           "cn_peak": {
             "ms": 60,
-            "loss": 4,
-            "date": "2026-12-07",
+            "loss": 0,
+            "date": "2026-12-21",
             "isp": {
               "电信": {
                 "ms": 66,
                 "loss": 0
               },
               "联通": {
-                "ms": 52,
-                "loss": 9
+                "ms": 56,
+                "loss": 0
               },
               "移动": {
-                "ms": 62,
-                "loss": 3
+                "ms": 58,
+                "loss": 0
               }
             }
           },
@@ -8940,7 +8914,7 @@
           "port_mbps": 1500,
           "traffic": "4TB",
           "traffic_en": "4TB",
-          "price_usd_month": 256.33,
+          "price_usd_month": 256.74,
           "monthly_billing": true,
           "renew_same_price": true,
           "location": "新加坡",
@@ -8954,7 +8928,7 @@
           "claude": "支持",
           "claude_en": "Supported",
           "in_stock": true,
-          "verified_date": "2026-12-21",
+          "verified_date": "2026-12-22",
           "test_ip": "45.135.43.11",
           "test_ip_region": null,
           "test_ip_region_en": null,
@@ -8979,20 +8953,20 @@
           },
           "cn_peak": {
             "ms": 71,
-            "loss": 4,
-            "date": "2026-12-07",
+            "loss": 0,
+            "date": "2026-12-21",
             "isp": {
               "电信": {
-                "ms": 66,
+                "ms": 68,
                 "loss": 0
               },
               "联通": {
-                "ms": 74,
-                "loss": 9
+                "ms": 75,
+                "loss": 0
               },
               "移动": {
-                "ms": 72,
-                "loss": 3
+                "ms": 70,
+                "loss": 0
               }
             }
           },
@@ -9063,7 +9037,7 @@
           "port_mbps": 1000,
           "traffic": "1TB",
           "traffic_en": "1TB",
-          "price_usd_month": 64.04,
+          "price_usd_month": 64.15,
           "monthly_billing": true,
           "renew_same_price": true,
           "location": "新加坡",
@@ -9077,7 +9051,7 @@
           "claude": "支持",
           "claude_en": "Supported",
           "in_stock": true,
-          "verified_date": "2026-12-21",
+          "verified_date": "2026-12-22",
           "test_ip": "45.135.43.11",
           "test_ip_region": null,
           "test_ip_region_en": null,
@@ -9102,20 +9076,20 @@
           },
           "cn_peak": {
             "ms": 71,
-            "loss": 4,
-            "date": "2026-12-07",
+            "loss": 0,
+            "date": "2026-12-21",
             "isp": {
               "电信": {
-                "ms": 66,
+                "ms": 68,
                 "loss": 0
               },
               "联通": {
-                "ms": 74,
-                "loss": 9
+                "ms": 75,
+                "loss": 0
               },
               "移动": {
-                "ms": 72,
-                "loss": 3
+                "ms": 70,
+                "loss": 0
               }
             }
           },
@@ -9185,7 +9159,7 @@
           "port_mbps": 1000,
           "traffic": "1TB",
           "traffic_en": "1TB",
-          "price_usd_month": 21.31,
+          "price_usd_month": 21.35,
           "monthly_billing": true,
           "renew_same_price": true,
           "location": "东京",
@@ -9199,7 +9173,7 @@
           "claude": "支持",
           "claude_en": "Supported",
           "in_stock": false,
-          "verified_date": "2026-12-21",
+          "verified_date": "2026-12-22",
           "test_ip": "103.201.131.7",
           "test_ip_region": null,
           "test_ip_region_en": null,
@@ -9223,21 +9197,21 @@
             }
           },
           "cn_peak": {
-            "ms": 112,
-            "loss": 11,
-            "date": "2026-12-07",
+            "ms": 119,
+            "loss": 10,
+            "date": "2026-12-21",
             "isp": {
               "电信": {
-                "ms": 125,
-                "loss": 9
+                "ms": 127,
+                "loss": 23
               },
               "联通": {
-                "ms": 117,
-                "loss": 20
+                "ms": 142,
+                "loss": 2
               },
               "移动": {
-                "ms": 95,
-                "loss": 5
+                "ms": 89,
+                "loss": 6
               }
             }
           },
@@ -9310,7 +9284,7 @@
           "port_mbps": 1000,
           "traffic": "1TB",
           "traffic_en": "1TB",
-          "price_usd_month": 10.63,
+          "price_usd_month": 10.65,
           "monthly_billing": true,
           "renew_same_price": true,
           "location": "东京",
@@ -9324,7 +9298,7 @@
           "claude": "支持",
           "claude_en": "Supported",
           "in_stock": false,
-          "verified_date": "2026-12-21",
+          "verified_date": "2026-12-22",
           "test_ip": "103.201.131.7",
           "test_ip_region": null,
           "test_ip_region_en": null,
@@ -9348,21 +9322,21 @@
             }
           },
           "cn_peak": {
-            "ms": 112,
-            "loss": 11,
-            "date": "2026-12-07",
+            "ms": 119,
+            "loss": 10,
+            "date": "2026-12-21",
             "isp": {
               "电信": {
-                "ms": 125,
-                "loss": 9
+                "ms": 127,
+                "loss": 23
               },
               "联通": {
-                "ms": 117,
-                "loss": 20
+                "ms": 142,
+                "loss": 2
               },
               "移动": {
-                "ms": 95,
-                "loss": 5
+                "ms": 89,
+                "loss": 6
               }
             }
           },
@@ -9435,7 +9409,7 @@
           "port_mbps": 1000,
           "traffic": "4TB",
           "traffic_en": "4TB",
-          "price_usd_month": 38.4,
+          "price_usd_month": 38.47,
           "monthly_billing": true,
           "renew_same_price": true,
           "location": "大阪",
@@ -9449,7 +9423,7 @@
           "claude": "支持",
           "claude_en": "Supported",
           "in_stock": false,
-          "verified_date": "2026-12-21",
+          "verified_date": "2026-12-22",
           "test_ip": "103.88.44.26",
           "test_ip_region": null,
           "test_ip_region_en": null,
@@ -9473,21 +9447,21 @@
             }
           },
           "cn_peak": {
-            "ms": 112,
-            "loss": 19,
-            "date": "2026-12-07",
+            "ms": 157,
+            "loss": 12,
+            "date": "2026-12-21",
             "isp": {
               "电信": {
-                "ms": 118,
-                "loss": 23
+                "ms": 259,
+                "loss": 12
               },
               "联通": {
                 "ms": 126,
-                "loss": 28
+                "loss": 26
               },
               "移动": {
-                "ms": 92,
-                "loss": 4
+                "ms": 91,
+                "loss": 0
               }
             }
           },
@@ -9560,7 +9534,7 @@
           "port_mbps": 1000,
           "traffic": "1TB",
           "traffic_en": "1TB",
-          "price_usd_month": 21.31,
+          "price_usd_month": 21.35,
           "monthly_billing": true,
           "renew_same_price": true,
           "location": "大阪",
@@ -9574,7 +9548,7 @@
           "claude": "支持",
           "claude_en": "Supported",
           "in_stock": false,
-          "verified_date": "2026-12-21",
+          "verified_date": "2026-12-22",
           "test_ip": "103.88.44.26",
           "test_ip_region": null,
           "test_ip_region_en": null,
@@ -9598,21 +9572,21 @@
             }
           },
           "cn_peak": {
-            "ms": 112,
-            "loss": 19,
-            "date": "2026-12-07",
+            "ms": 157,
+            "loss": 12,
+            "date": "2026-12-21",
             "isp": {
               "电信": {
-                "ms": 118,
-                "loss": 23
+                "ms": 259,
+                "loss": 12
               },
               "联通": {
                 "ms": 126,
-                "loss": 28
+                "loss": 26
               },
               "移动": {
-                "ms": 92,
-                "loss": 4
+                "ms": 91,
+                "loss": 0
               }
             }
           },
@@ -9685,7 +9659,7 @@
           "port_mbps": 1000,
           "traffic": "1TB",
           "traffic_en": "1TB",
-          "price_usd_month": 9.56,
+          "price_usd_month": 9.58,
           "monthly_billing": true,
           "renew_same_price": true,
           "location": "大阪",
@@ -9699,7 +9673,7 @@
           "claude": "支持",
           "claude_en": "Supported",
           "in_stock": false,
-          "verified_date": "2026-12-21",
+          "verified_date": "2026-12-22",
           "test_ip": "103.88.44.26",
           "test_ip_region": null,
           "test_ip_region_en": null,
@@ -9723,21 +9697,21 @@
             }
           },
           "cn_peak": {
-            "ms": 112,
-            "loss": 19,
-            "date": "2026-12-07",
+            "ms": 157,
+            "loss": 12,
+            "date": "2026-12-21",
             "isp": {
               "电信": {
-                "ms": 118,
-                "loss": 23
+                "ms": 259,
+                "loss": 12
               },
               "联通": {
                 "ms": 126,
-                "loss": 28
+                "loss": 26
               },
               "移动": {
-                "ms": 92,
-                "loss": 4
+                "ms": 91,
+                "loss": 0
               }
             }
           },
@@ -9810,7 +9784,7 @@
           "port_mbps": 1000,
           "traffic": "8TB",
           "traffic_en": "8TB",
-          "price_usd_month": 21.31,
+          "price_usd_month": 21.35,
           "monthly_billing": true,
           "renew_same_price": true,
           "location": "中国香港",
@@ -9824,7 +9798,7 @@
           "claude": "不支持",
           "claude_en": "Not supported",
           "in_stock": false,
-          "verified_date": "2026-12-21",
+          "verified_date": "2026-12-22",
           "test_ip": "45.125.0.9",
           "test_ip_region": null,
           "test_ip_region_en": null,
@@ -9848,21 +9822,21 @@
             }
           },
           "cn_peak": {
-            "ms": 255,
-            "loss": 18,
-            "date": "2026-12-07",
+            "ms": 225,
+            "loss": 13,
+            "date": "2026-12-21",
             "isp": {
               "电信": {
-                "ms": 349,
-                "loss": 10
+                "ms": 351,
+                "loss": 7
               },
               "联通": {
-                "ms": 289,
-                "loss": 28
+                "ms": 250,
+                "loss": 30
               },
               "移动": {
-                "ms": 101,
-                "loss": 17
+                "ms": 88,
+                "loss": 5
               }
             }
           },
@@ -9935,7 +9909,7 @@
           "port_mbps": 1000,
           "traffic": "1TB",
           "traffic_en": "1TB",
-          "price_usd_month": 7.42,
+          "price_usd_month": 7.44,
           "monthly_billing": true,
           "renew_same_price": true,
           "location": "中国香港",
@@ -9949,7 +9923,7 @@
           "claude": "不支持",
           "claude_en": "Not supported",
           "in_stock": true,
-          "verified_date": "2026-12-21",
+          "verified_date": "2026-12-22",
           "test_ip": "45.125.0.9",
           "test_ip_region": null,
           "test_ip_region_en": null,
@@ -9973,21 +9947,21 @@
             }
           },
           "cn_peak": {
-            "ms": 255,
-            "loss": 18,
-            "date": "2026-12-07",
+            "ms": 225,
+            "loss": 13,
+            "date": "2026-12-21",
             "isp": {
               "电信": {
-                "ms": 349,
-                "loss": 10
+                "ms": 351,
+                "loss": 7
               },
               "联通": {
-                "ms": 289,
-                "loss": 28
+                "ms": 250,
+                "loss": 30
               },
               "移动": {
-                "ms": 101,
-                "loss": 17
+                "ms": 88,
+                "loss": 5
               }
             }
           },
@@ -10060,7 +10034,7 @@
           "port_mbps": 1000,
           "traffic": "1TB",
           "traffic_en": "1TB",
-          "price_usd_month": 17.04,
+          "price_usd_month": 17.07,
           "monthly_billing": true,
           "renew_same_price": true,
           "location": "新加坡",
@@ -10073,8 +10047,8 @@
           ],
           "claude": "支持",
           "claude_en": "Supported",
-          "in_stock": true,
-          "verified_date": "2026-12-21",
+          "in_stock": false,
+          "verified_date": "2026-12-22",
           "test_ip": "45.87.92.69",
           "test_ip_region": null,
           "test_ip_region_en": null,
@@ -10098,21 +10072,21 @@
             }
           },
           "cn_peak": {
-            "ms": 129,
-            "loss": 18,
-            "date": "2026-12-07",
+            "ms": 137,
+            "loss": 11,
+            "date": "2026-12-21",
             "isp": {
               "电信": {
-                "ms": 72,
-                "loss": 18
+                "ms": 89,
+                "loss": 7
               },
               "联通": {
-                "ms": 204,
-                "loss": 25
+                "ms": 189,
+                "loss": 9
               },
               "移动": {
-                "ms": 119,
-                "loss": 9
+                "ms": 134,
+                "loss": 17
               }
             }
           },
@@ -10185,7 +10159,7 @@
           "port_mbps": 1000,
           "traffic": "1TB",
           "traffic_en": "1TB",
-          "price_usd_month": 21.31,
+          "price_usd_month": 21.35,
           "monthly_billing": true,
           "renew_same_price": true,
           "location": "悉尼",
@@ -10199,7 +10173,7 @@
           "claude": "支持",
           "claude_en": "Supported",
           "in_stock": false,
-          "verified_date": "2026-12-21",
+          "verified_date": "2026-12-22",
           "test_ip": "146.19.0.4",
           "test_ip_region": null,
           "test_ip_region_en": null,
@@ -10223,21 +10197,21 @@
             }
           },
           "cn_peak": {
-            "ms": 188,
-            "loss": 5,
-            "date": "2026-12-07",
+            "ms": 189,
+            "loss": 1,
+            "date": "2026-12-21",
             "isp": {
               "电信": {
-                "ms": 223,
-                "loss": 3
+                "ms": 230,
+                "loss": 0
               },
               "联通": {
-                "ms": 169,
-                "loss": 10
+                "ms": 168,
+                "loss": 0
               },
               "移动": {
-                "ms": 169,
-                "loss": 3
+                "ms": 172,
+                "loss": 4
               }
             }
           },
@@ -10310,7 +10284,7 @@
           "port_mbps": 1000,
           "traffic": "1TB",
           "traffic_en": "1TB",
-          "price_usd_month": 7.42,
+          "price_usd_month": 7.44,
           "monthly_billing": true,
           "renew_same_price": true,
           "location": "悉尼",
@@ -10324,7 +10298,7 @@
           "claude": "支持",
           "claude_en": "Supported",
           "in_stock": false,
-          "verified_date": "2026-12-21",
+          "verified_date": "2026-12-22",
           "test_ip": "146.19.0.4",
           "test_ip_region": null,
           "test_ip_region_en": null,
@@ -10348,21 +10322,21 @@
             }
           },
           "cn_peak": {
-            "ms": 188,
-            "loss": 5,
-            "date": "2026-12-07",
+            "ms": 189,
+            "loss": 1,
+            "date": "2026-12-21",
             "isp": {
               "电信": {
-                "ms": 223,
-                "loss": 3
+                "ms": 230,
+                "loss": 0
               },
               "联通": {
-                "ms": 169,
-                "loss": 10
+                "ms": 168,
+                "loss": 0
               },
               "移动": {
-                "ms": 169,
-                "loss": 3
+                "ms": 172,
+                "loss": 4
               }
             }
           },
@@ -10435,7 +10409,7 @@
           "port_mbps": 1000,
           "traffic": "1TB",
           "traffic_en": "1TB",
-          "price_usd_month": 42.68,
+          "price_usd_month": 42.75,
           "monthly_billing": true,
           "renew_same_price": true,
           "location": "圣何塞",
@@ -10449,7 +10423,7 @@
           "claude": "支持",
           "claude_en": "Supported",
           "in_stock": false,
-          "verified_date": "2026-12-21",
+          "verified_date": "2026-12-22",
           "test_ip": "104.245.12.188",
           "test_ip_region": null,
           "test_ip_region_en": null,
@@ -10473,20 +10447,20 @@
             }
           },
           "cn_peak": {
-            "ms": 166,
-            "loss": 4,
-            "date": "2026-12-07",
+            "ms": 167,
+            "loss": 0,
+            "date": "2026-12-21",
             "isp": {
               "电信": {
-                "ms": 159,
+                "ms": 153,
                 "loss": 0
               },
               "联通": {
-                "ms": 179,
-                "loss": 10
+                "ms": 182,
+                "loss": 0
               },
               "移动": {
-                "ms": 160,
+                "ms": 165,
                 "loss": 0
               }
             }
@@ -10560,7 +10534,7 @@
           "port_mbps": 1000,
           "traffic": "1TB",
           "traffic_en": "1TB",
-          "price_usd_month": 9.56,
+          "price_usd_month": 9.58,
           "monthly_billing": true,
           "renew_same_price": true,
           "location": "圣何塞",
@@ -10574,7 +10548,7 @@
           "claude": "支持",
           "claude_en": "Supported",
           "in_stock": false,
-          "verified_date": "2026-12-21",
+          "verified_date": "2026-12-22",
           "test_ip": "104.245.12.188",
           "test_ip_region": null,
           "test_ip_region_en": null,
@@ -10598,20 +10572,20 @@
             }
           },
           "cn_peak": {
-            "ms": 166,
-            "loss": 4,
-            "date": "2026-12-07",
+            "ms": 167,
+            "loss": 0,
+            "date": "2026-12-21",
             "isp": {
               "电信": {
-                "ms": 159,
+                "ms": 153,
                 "loss": 0
               },
               "联通": {
-                "ms": 179,
-                "loss": 10
+                "ms": 182,
+                "loss": 0
               },
               "移动": {
-                "ms": 160,
+                "ms": 165,
                 "loss": 0
               }
             }
@@ -10685,7 +10659,7 @@
           "port_mbps": 1000,
           "traffic": "1TB",
           "traffic_en": "1TB",
-          "price_usd_month": 21.31,
+          "price_usd_month": 21.35,
           "monthly_billing": true,
           "renew_same_price": true,
           "location": "阿姆斯特丹",
@@ -10699,7 +10673,7 @@
           "claude": "支持",
           "claude_en": "Supported",
           "in_stock": false,
-          "verified_date": "2026-12-21",
+          "verified_date": "2026-12-22",
           "test_ip": "78.142.195.215",
           "test_ip_region": null,
           "test_ip_region_en": null,
@@ -10723,20 +10697,20 @@
             }
           },
           "cn_peak": {
-            "ms": 169,
-            "loss": 3,
-            "date": "2026-12-07",
+            "ms": 171,
+            "loss": 0,
+            "date": "2026-12-21",
             "isp": {
               "电信": {
-                "ms": 185,
+                "ms": 182,
                 "loss": 0
               },
               "联通": {
-                "ms": 160,
-                "loss": 9
+                "ms": 170,
+                "loss": 0
               },
               "移动": {
-                "ms": 161,
+                "ms": 163,
                 "loss": 0
               }
             }
@@ -10810,7 +10784,7 @@
           "port_mbps": 1000,
           "traffic": "1TB",
           "traffic_en": "1TB",
-          "price_usd_month": 7.42,
+          "price_usd_month": 7.44,
           "monthly_billing": true,
           "renew_same_price": true,
           "location": "阿姆斯特丹",
@@ -10824,7 +10798,7 @@
           "claude": "支持",
           "claude_en": "Supported",
           "in_stock": false,
-          "verified_date": "2026-12-21",
+          "verified_date": "2026-12-22",
           "test_ip": "78.142.195.215",
           "test_ip_region": null,
           "test_ip_region_en": null,
@@ -10848,20 +10822,20 @@
             }
           },
           "cn_peak": {
-            "ms": 169,
-            "loss": 3,
-            "date": "2026-12-07",
+            "ms": 171,
+            "loss": 0,
+            "date": "2026-12-21",
             "isp": {
               "电信": {
-                "ms": 185,
+                "ms": 182,
                 "loss": 0
               },
               "联通": {
-                "ms": 160,
-                "loss": 9
+                "ms": 170,
+                "loss": 0
               },
               "移动": {
-                "ms": 161,
+                "ms": 163,
                 "loss": 0
               }
             }
@@ -10937,7 +10911,7 @@
           "port_mbps": 1750,
           "traffic": "4TB",
           "traffic_en": "4TB",
-          "price_usd_month": 64.04,
+          "price_usd_month": 64.15,
           "monthly_billing": true,
           "renew_same_price": true,
           "location": "法兰克福",
@@ -10951,7 +10925,7 @@
           "claude": "支持",
           "claude_en": "Supported",
           "in_stock": false,
-          "verified_date": "2026-12-21",
+          "verified_date": "2026-12-22",
           "test_ip": "45.80.188.66",
           "test_ip_region": null,
           "test_ip_region_en": null,
@@ -10975,21 +10949,21 @@
             }
           },
           "cn_peak": {
-            "ms": 168,
-            "loss": 7,
-            "date": "2026-12-07",
+            "ms": 162,
+            "loss": 0,
+            "date": "2026-12-21",
             "isp": {
               "电信": {
                 "ms": 180,
                 "loss": 0
               },
               "联通": {
-                "ms": 146,
-                "loss": 9
+                "ms": 154,
+                "loss": 0
               },
               "移动": {
-                "ms": 181,
-                "loss": 10
+                "ms": 152,
+                "loss": 0
               }
             }
           },
@@ -11064,7 +11038,7 @@
           "port_mbps": 1250,
           "traffic": "1TB",
           "traffic_en": "1TB",
-          "price_usd_month": 17.04,
+          "price_usd_month": 17.07,
           "monthly_billing": true,
           "renew_same_price": true,
           "location": "法兰克福",
@@ -11078,7 +11052,7 @@
           "claude": "支持",
           "claude_en": "Supported",
           "in_stock": false,
-          "verified_date": "2026-12-21",
+          "verified_date": "2026-12-22",
           "test_ip": "45.80.188.66",
           "test_ip_region": null,
           "test_ip_region_en": null,
@@ -11102,21 +11076,21 @@
             }
           },
           "cn_peak": {
-            "ms": 168,
-            "loss": 7,
-            "date": "2026-12-07",
+            "ms": 162,
+            "loss": 0,
+            "date": "2026-12-21",
             "isp": {
               "电信": {
                 "ms": 180,
                 "loss": 0
               },
               "联通": {
-                "ms": 146,
-                "loss": 9
+                "ms": 154,
+                "loss": 0
               },
               "移动": {
-                "ms": 181,
-                "loss": 10
+                "ms": 152,
+                "loss": 0
               }
             }
           },
@@ -11190,7 +11164,7 @@
           "port_mbps": 1000,
           "traffic": "1TB",
           "traffic_en": "1TB",
-          "price_usd_month": 21.31,
+          "price_usd_month": 21.35,
           "monthly_billing": true,
           "renew_same_price": true,
           "location": "法兰克福",
@@ -11204,7 +11178,7 @@
           "claude": "支持",
           "claude_en": "Supported",
           "in_stock": false,
-          "verified_date": "2026-12-21",
+          "verified_date": "2026-12-22",
           "test_ip": "45.80.188.66",
           "test_ip_region": null,
           "test_ip_region_en": null,
@@ -11228,21 +11202,21 @@
             }
           },
           "cn_peak": {
-            "ms": 168,
-            "loss": 7,
-            "date": "2026-12-07",
+            "ms": 162,
+            "loss": 0,
+            "date": "2026-12-21",
             "isp": {
               "电信": {
                 "ms": 180,
                 "loss": 0
               },
               "联通": {
-                "ms": 146,
-                "loss": 9
+                "ms": 154,
+                "loss": 0
               },
               "移动": {
-                "ms": 181,
-                "loss": 10
+                "ms": 152,
+                "loss": 0
               }
             }
           },
@@ -11316,7 +11290,7 @@
           "port_mbps": 1000,
           "traffic": "1TB",
           "traffic_en": "1TB",
-          "price_usd_month": 7.42,
+          "price_usd_month": 7.44,
           "monthly_billing": true,
           "renew_same_price": true,
           "location": "法兰克福",
@@ -11330,7 +11304,7 @@
           "claude": "支持",
           "claude_en": "Supported",
           "in_stock": false,
-          "verified_date": "2026-12-21",
+          "verified_date": "2026-12-22",
           "test_ip": "45.80.188.66",
           "test_ip_region": null,
           "test_ip_region_en": null,
@@ -11354,21 +11328,21 @@
             }
           },
           "cn_peak": {
-            "ms": 168,
-            "loss": 7,
-            "date": "2026-12-07",
+            "ms": 162,
+            "loss": 0,
+            "date": "2026-12-21",
             "isp": {
               "电信": {
                 "ms": 180,
                 "loss": 0
               },
               "联通": {
-                "ms": 146,
-                "loss": 9
+                "ms": 154,
+                "loss": 0
               },
               "移动": {
-                "ms": 181,
-                "loss": 10
+                "ms": 152,
+                "loss": 0
               }
             }
           },
@@ -11442,7 +11416,7 @@
           "port_mbps": 1000,
           "traffic": "1TB",
           "traffic_en": "1TB",
-          "price_usd_month": 21.31,
+          "price_usd_month": 21.35,
           "monthly_billing": true,
           "renew_same_price": true,
           "location": "伦敦",
@@ -11456,7 +11430,7 @@
           "claude": "支持",
           "claude_en": "Supported",
           "in_stock": false,
-          "verified_date": "2026-12-21",
+          "verified_date": "2026-12-22",
           "test_ip": "185.248.86.21",
           "test_ip_region": null,
           "test_ip_region_en": null,
@@ -11480,21 +11454,21 @@
             }
           },
           "cn_peak": {
-            "ms": 173,
-            "loss": 5,
-            "date": "2026-12-07",
+            "ms": 186,
+            "loss": 0,
+            "date": "2026-12-21",
             "isp": {
               "电信": {
-                "ms": 192,
-                "loss": 3
+                "ms": 215,
+                "loss": 0
               },
               "联通": {
-                "ms": 162,
-                "loss": 9
+                "ms": 174,
+                "loss": 0
               },
               "移动": {
-                "ms": 166,
-                "loss": 3
+                "ms": 170,
+                "loss": 0
               }
             }
           },
@@ -11568,7 +11542,7 @@
           "port_mbps": 1000,
           "traffic": "1TB",
           "traffic_en": "1TB",
-          "price_usd_month": 7.42,
+          "price_usd_month": 7.44,
           "monthly_billing": true,
           "renew_same_price": true,
           "location": "伦敦",
@@ -11582,7 +11556,7 @@
           "claude": "支持",
           "claude_en": "Supported",
           "in_stock": false,
-          "verified_date": "2026-12-21",
+          "verified_date": "2026-12-22",
           "test_ip": "185.248.86.21",
           "test_ip_region": null,
           "test_ip_region_en": null,
@@ -11606,21 +11580,21 @@
             }
           },
           "cn_peak": {
-            "ms": 173,
-            "loss": 5,
-            "date": "2026-12-07",
+            "ms": 186,
+            "loss": 0,
+            "date": "2026-12-21",
             "isp": {
               "电信": {
-                "ms": 192,
-                "loss": 3
+                "ms": 215,
+                "loss": 0
               },
               "联通": {
-                "ms": 162,
-                "loss": 9
+                "ms": 174,
+                "loss": 0
               },
               "移动": {
-                "ms": 166,
-                "loss": 3
+                "ms": 170,
+                "loss": 0
               }
             }
           },
@@ -11693,7 +11667,7 @@
           "port_mbps": 1000,
           "traffic": "8TB",
           "traffic_en": "8TB",
-          "price_usd_month": 21.31,
+          "price_usd_month": 21.35,
           "monthly_billing": true,
           "renew_same_price": true,
           "location": "杜塞尔多夫",
@@ -11707,7 +11681,7 @@
           "claude": "支持",
           "claude_en": "Supported",
           "in_stock": false,
-          "verified_date": "2026-12-21",
+          "verified_date": "2026-12-22",
           "test_ip": "62.133.35.88",
           "test_ip_region": null,
           "test_ip_region_en": null,
@@ -11731,21 +11705,21 @@
             }
           },
           "cn_peak": {
-            "ms": 243,
-            "loss": 7,
-            "date": "2026-12-07",
+            "ms": 242,
+            "loss": 3,
+            "date": "2026-12-21",
             "isp": {
               "电信": {
-                "ms": 209,
-                "loss": 3
+                "ms": 214,
+                "loss": 7
               },
               "联通": {
-                "ms": 207,
-                "loss": 3
+                "ms": 217,
+                "loss": 2
               },
               "移动": {
-                "ms": 306,
-                "loss": 15
+                "ms": 290,
+                "loss": 0
               }
             }
           },
@@ -11818,7 +11792,7 @@
           "port_mbps": 1000,
           "traffic": "1TB",
           "traffic_en": "1TB",
-          "price_usd_month": 7.42,
+          "price_usd_month": 7.44,
           "monthly_billing": true,
           "renew_same_price": true,
           "location": "杜塞尔多夫",
@@ -11832,7 +11806,7 @@
           "claude": "支持",
           "claude_en": "Supported",
           "in_stock": true,
-          "verified_date": "2026-12-21",
+          "verified_date": "2026-12-22",
           "test_ip": "62.133.35.88",
           "test_ip_region": null,
           "test_ip_region_en": null,
@@ -11856,21 +11830,21 @@
             }
           },
           "cn_peak": {
-            "ms": 243,
-            "loss": 7,
-            "date": "2026-12-07",
+            "ms": 242,
+            "loss": 3,
+            "date": "2026-12-21",
             "isp": {
               "电信": {
-                "ms": 209,
-                "loss": 3
+                "ms": 214,
+                "loss": 7
               },
               "联通": {
-                "ms": 207,
-                "loss": 3
+                "ms": 217,
+                "loss": 2
               },
               "移动": {
-                "ms": 306,
-                "loss": 15
+                "ms": 290,
+                "loss": 0
               }
             }
           },
@@ -11943,7 +11917,7 @@
           "port_mbps": 1000,
           "traffic": "8TB",
           "traffic_en": "8TB",
-          "price_usd_month": 21.31,
+          "price_usd_month": 21.35,
           "monthly_billing": true,
           "renew_same_price": true,
           "location": "塔林",
@@ -11957,7 +11931,7 @@
           "claude": "支持",
           "claude_en": "Supported",
           "in_stock": false,
-          "verified_date": "2026-12-21",
+          "verified_date": "2026-12-22",
           "test_ip": "185.37.252.136",
           "test_ip_region": null,
           "test_ip_region_en": null,
@@ -11981,21 +11955,21 @@
             }
           },
           "cn_peak": {
-            "ms": 254,
-            "loss": 12,
-            "date": "2026-12-07",
+            "ms": 243,
+            "loss": 4,
+            "date": "2026-12-21",
             "isp": {
               "电信": {
-                "ms": 248,
-                "loss": 6
+                "ms": 233,
+                "loss": 5
               },
               "联通": {
-                "ms": 250,
-                "loss": 11
+                "ms": 248,
+                "loss": 0
               },
               "移动": {
-                "ms": 264,
-                "loss": 17
+                "ms": 249,
+                "loss": 6
               }
             }
           },
@@ -12068,7 +12042,7 @@
           "port_mbps": 1000,
           "traffic": "1TB",
           "traffic_en": "1TB",
-          "price_usd_month": 7.42,
+          "price_usd_month": 7.44,
           "monthly_billing": true,
           "renew_same_price": true,
           "location": "塔林",
@@ -12082,7 +12056,7 @@
           "claude": "支持",
           "claude_en": "Supported",
           "in_stock": true,
-          "verified_date": "2026-12-21",
+          "verified_date": "2026-12-22",
           "test_ip": "185.37.252.136",
           "test_ip_region": null,
           "test_ip_region_en": null,
@@ -12106,21 +12080,21 @@
             }
           },
           "cn_peak": {
-            "ms": 254,
-            "loss": 12,
-            "date": "2026-12-07",
+            "ms": 243,
+            "loss": 4,
+            "date": "2026-12-21",
             "isp": {
               "电信": {
-                "ms": 248,
-                "loss": 6
+                "ms": 233,
+                "loss": 5
               },
               "联通": {
-                "ms": 250,
-                "loss": 11
+                "ms": 248,
+                "loss": 0
               },
               "移动": {
-                "ms": 264,
-                "loss": 17
+                "ms": 249,
+                "loss": 6
               }
             }
           },
@@ -12230,7 +12204,7 @@
           "claude": "支持",
           "claude_en": "Supported",
           "in_stock": true,
-          "verified_date": "2026-12-21",
+          "verified_date": "2026-12-22",
           "test_ip": "103.85.24.141",
           "test_ip_region": null,
           "test_ip_region_en": null,
@@ -12453,7 +12427,7 @@
           "claude": "支持",
           "claude_en": "Supported",
           "in_stock": true,
-          "verified_date": "2026-12-21",
+          "verified_date": "2026-12-22",
           "test_ip": "103.85.24.141",
           "test_ip_region": null,
           "test_ip_region_en": null,
@@ -12676,7 +12650,7 @@
           "claude": "支持",
           "claude_en": "Supported",
           "in_stock": true,
-          "verified_date": "2026-12-21",
+          "verified_date": "2026-12-22",
           "test_ip": "45.154.14.14",
           "test_ip_region": null,
           "test_ip_region_en": null,
@@ -12899,7 +12873,7 @@
           "claude": "支持",
           "claude_en": "Supported",
           "in_stock": true,
-          "verified_date": "2026-12-21",
+          "verified_date": "2026-12-22",
           "test_ip": "45.154.14.14",
           "test_ip_region": null,
           "test_ip_region_en": null,
@@ -13047,7 +13021,7 @@
           "claude": "支持",
           "claude_en": "Supported",
           "in_stock": false,
-          "verified_date": "2026-12-21",
+          "verified_date": "2026-12-22",
           "test_ip": "185.186.146.8",
           "test_ip_region": null,
           "test_ip_region_en": null,
@@ -13172,7 +13146,7 @@
           "claude": "支持",
           "claude_en": "Supported",
           "in_stock": false,
-          "verified_date": "2026-12-21",
+          "verified_date": "2026-12-22",
           "test_ip": "45.12.89.80",
           "test_ip_region": null,
           "test_ip_region_en": null,
@@ -13297,7 +13271,7 @@
           "claude": "支持",
           "claude_en": "Supported",
           "in_stock": false,
-          "verified_date": "2026-12-21",
+          "verified_date": "2026-12-22",
           "test_ip": "45.12.89.80",
           "test_ip_region": null,
           "test_ip_region_en": null,
@@ -13424,7 +13398,7 @@
           "claude": "支持",
           "claude_en": "Supported",
           "in_stock": false,
-          "verified_date": "2026-12-21",
+          "verified_date": "2026-12-22",
           "test_ip": "185.186.146.8",
           "test_ip_region": null,
           "test_ip_region_en": null,
@@ -13705,7 +13679,7 @@
           "claude": "支持",
           "claude_en": "Supported",
           "in_stock": false,
-          "verified_date": "2026-12-21",
+          "verified_date": "2026-12-22",
           "test_ip": "104.233.147.13",
           "test_ip_region": null,
           "test_ip_region_en": null,
@@ -13853,7 +13827,7 @@
           "claude": "不支持",
           "claude_en": "Not supported",
           "in_stock": false,
-          "verified_date": "2026-12-21",
+          "verified_date": "2026-12-22",
           "test_ip": "177.4.8.254",
           "test_ip_region": null,
           "test_ip_region_en": null,
@@ -13978,7 +13952,7 @@
           "claude": "支持",
           "claude_en": "Supported",
           "in_stock": true,
-          "verified_date": "2026-12-21",
+          "verified_date": "2026-12-22",
           "test_ip": "103.110.221.254",
           "test_ip_region": null,
           "test_ip_region_en": null,
@@ -14103,7 +14077,7 @@
           "claude": "支持",
           "claude_en": "Supported",
           "in_stock": true,
-          "verified_date": "2026-12-21",
+          "verified_date": "2026-12-22",
           "test_ip": "177.3.40.254",
           "test_ip_region": null,
           "test_ip_region_en": null,
@@ -14228,7 +14202,7 @@
           "claude": "支持",
           "claude_en": "Supported",
           "in_stock": true,
-          "verified_date": "2026-12-21",
+          "verified_date": "2026-12-22",
           "test_ip": "177.5.76.254",
           "test_ip_region": null,
           "test_ip_region_en": null,
@@ -14353,7 +14327,7 @@
           "claude": "不支持",
           "claude_en": "Not supported",
           "in_stock": false,
-          "verified_date": "2026-12-21",
+          "verified_date": "2026-12-22",
           "test_ip": "177.4.8.254",
           "test_ip_region": null,
           "test_ip_region_en": null,
@@ -14478,7 +14452,7 @@
           "claude": "支持",
           "claude_en": "Supported",
           "in_stock": true,
-          "verified_date": "2026-12-21",
+          "verified_date": "2026-12-22",
           "test_ip": "177.5.76.254",
           "test_ip_region": null,
           "test_ip_region_en": null,
@@ -14603,7 +14577,7 @@
           "claude": "支持",
           "claude_en": "Supported",
           "in_stock": true,
-          "verified_date": "2026-12-21",
+          "verified_date": "2026-12-22",
           "test_ip": "103.110.221.254",
           "test_ip_region": null,
           "test_ip_region_en": null,
@@ -14728,7 +14702,7 @@
           "claude": "支持",
           "claude_en": "Supported",
           "in_stock": true,
-          "verified_date": "2026-12-21",
+          "verified_date": "2026-12-22",
           "test_ip": "177.3.40.254",
           "test_ip_region": null,
           "test_ip_region_en": null,
@@ -14877,7 +14851,7 @@
           "claude": "不支持",
           "claude_en": "Not supported",
           "in_stock": false,
-          "verified_date": "2026-12-21",
+          "verified_date": "2026-12-22",
           "test_ip": "200.222.229.254",
           "test_ip_region": null,
           "test_ip_region_en": null,
@@ -15003,7 +14977,7 @@
           "claude": "不支持",
           "claude_en": "Not supported",
           "in_stock": false,
-          "verified_date": "2026-12-21",
+          "verified_date": "2026-12-22",
           "test_ip": "200.222.229.254",
           "test_ip_region": null,
           "test_ip_region_en": null,
@@ -15129,7 +15103,7 @@
           "claude": "支持",
           "claude_en": "Supported",
           "in_stock": true,
-          "verified_date": "2026-12-21",
+          "verified_date": "2026-12-22",
           "test_ip": "142.248.136.254",
           "test_ip_region": null,
           "test_ip_region_en": null,
@@ -15255,7 +15229,7 @@
           "claude": "支持",
           "claude_en": "Supported",
           "in_stock": true,
-          "verified_date": "2026-12-21",
+          "verified_date": "2026-12-22",
           "test_ip": "142.248.136.254",
           "test_ip_region": null,
           "test_ip_region_en": null,
@@ -15380,7 +15354,7 @@
           "claude": "支持",
           "claude_en": "Supported",
           "in_stock": true,
-          "verified_date": "2026-12-21",
+          "verified_date": "2026-12-22",
           "test_ip": "177.5.75.254",
           "test_ip_region": null,
           "test_ip_region_en": null,
@@ -15505,7 +15479,7 @@
           "claude": "支持",
           "claude_en": "Supported",
           "in_stock": true,
-          "verified_date": "2026-12-21",
+          "verified_date": "2026-12-22",
           "test_ip": "177.5.75.254",
           "test_ip_region": null,
           "test_ip_region_en": null,
@@ -15632,7 +15606,7 @@
           "claude": "支持",
           "claude_en": "Supported",
           "in_stock": true,
-          "verified_date": "2026-12-21",
+          "verified_date": "2026-12-22",
           "test_ip": "177.3.37.254",
           "test_ip_region": null,
           "test_ip_region_en": null,
@@ -15759,7 +15733,7 @@
           "claude": "支持",
           "claude_en": "Supported",
           "in_stock": true,
-          "verified_date": "2026-12-21",
+          "verified_date": "2026-12-22",
           "test_ip": "177.3.37.254",
           "test_ip_region": null,
           "test_ip_region_en": null,
