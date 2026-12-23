@@ -1,6 +1,6 @@
 # VPS Latency & Pricing Benchmark（每日实测 VPS 延迟与价格基准）
 
-> **Last updated**: 2026-12-22 · **Tracked**: 14 vendors, 115 plans · **Live site**: [https://vps.appsail.dev](https://vps.appsail.dev/) ([English](https://vps.appsail.dev/en/))
+> **Last updated**: 2026-12-23 · **Tracked**: 14 vendors, 115 plans · **Live site**: [https://vps.appsail.dev](https://vps.appsail.dev/) ([English](https://vps.appsail.dev/en/))
 
 Open, daily-updated VPS latency, routing, and hand-verified pricing benchmarks for **Claude Code**, **always-on AI agents**, **CN2 GIA / AS9929 / CMIN2 China-optimized routes**, and **Asia-Pacific / US West servers**.
 
@@ -46,11 +46,11 @@ Automatically synced every day via GitHub Actions from public JSON endpoints on 
 
 | 商家 | 套餐 | 机房 | 月价 (USD) | 21:00 晚高峰实测 | 去程实测路由 |
 | --- | --- | --- | --- | --- | --- |
-| [V.PS](https://vps.appsail.dev/vpshosting/) | NRT EPYC Flow Gen 2（Performance，CTGNet） | 东京 | $128.34 | 电信 66 · 联通 56 · 移动 58 ms | 电信 CN2 · 联通 9929 |
+| [V.PS](https://vps.appsail.dev/vpshosting/) | NRT EPYC Flow Gen 2（Performance，CTGNet） | 东京 | $128.37 | 电信 66 · 联通 56 · 移动 58 ms | 电信 CN2 · 联通 9929 |
 | [莱卡云](https://vps.appsail.dev/lcayun/) | 日本 BGP 弹性 2 核 8G | 日本 | $16.27 | 电信 56 · 联通 56 · 移动 75（丢包 7%） ms | 电信 CN2 · 联通 9929 · 移动 CMI |
 | [华纳云](https://vps.appsail.dev/hncloud/) | 新加坡云 4C8G 5M | 新加坡 | $51.64 | 电信 66 · 联通 70 · 移动 71 ms | 电信 CN2 · 联通 4837 · 移动 CMI |
 | [Jtti](https://vps.appsail.dev/jtti/) | SG CLOUD 4C8G 月付 | 新加坡 | $53.32 | 电信 68（丢包 5%） · 联通 74 · 移动 69（丢包 17%） ms | 电信 CN2 · 联通 4837 · 移动 CMIN2 |
-| [V.PS](https://vps.appsail.dev/vpshosting/) | SIN EPYC Enterprise（Performance，CTGNet） | 新加坡 | $256.74 | 电信 68 · 联通 75 · 移动 70 ms | 电信 CN2 · 联通 9929 |
+| [V.PS](https://vps.appsail.dev/vpshosting/) | SIN EPYC Enterprise（Performance，CTGNet） | 新加坡 | $256.80 | 电信 68 · 联通 75 · 移动 70 ms | 电信 CN2 · 联通 9929 |
 
 ---
 

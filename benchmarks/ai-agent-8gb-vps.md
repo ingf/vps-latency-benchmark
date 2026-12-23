@@ -1,6 +1,6 @@
 # Best 8GB+ RAM VPS for AI Agents: Always-On Pricing & Latency Benchmark
 
-> Updated: 2026-12-22 · Full English guide: [https://vps.appsail.dev/en/guide/ai-agent/](https://vps.appsail.dev/en/guide/ai-agent/)
+> Updated: 2026-12-23 · Full English guide: [https://vps.appsail.dev/en/guide/ai-agent/](https://vps.appsail.dev/en/guide/ai-agent/)
 
 ## Why 8GB RAM Is the Sweet Spot for Always-On AI Agents
 
