@@ -1,6 +1,6 @@
 # 国内连 Claude Code VPS 晚高峰实测榜（电信 / 联通 / 移动 8GB 主力机）
 
-> Updated: 2026-12-25 · Full interactive guide & setup walkthrough: [https://vps.appsail.dev/guide/china-claude-code-vps/](https://vps.appsail.dev/guide/china-claude-code-vps/)
+> Updated: 2026-12-26 · Full interactive guide & setup walkthrough: [https://vps.appsail.dev/guide/china-claude-code-vps/](https://vps.appsail.dev/guide/china-claude-code-vps/)
 
 ## 核心结论（必读）
 
@@ -14,9 +14,9 @@
 
 | 排名 | 商家 | 套餐 | 机房 | 配置 | 月价 (USD) | 平时实测 | 21:00 晚高峰实测 | 去程实测路由 | 库存 | 测试 IP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 1 | [V.PS](https://vps.appsail.dev/vpshosting/) | NRT EPYC Flow Gen 2（Performance，CTGNet） | 东京 | 2 核 / 8G / 60GB NVMe | $128.38 | 电信 57 · 联通 52 · 移动 56 ms | 电信 66 · 联通 56 · 移动 58 ms | 电信 CN2 · 联通 9929 | 有货 | 45.94.40.13 |
+| 1 | [V.PS](https://vps.appsail.dev/vpshosting/) | NRT EPYC Flow Gen 2（Performance，CTGNet） | 东京 | 2 核 / 8G / 60GB NVMe | $128.34 | 电信 50 · 联通 56 · 移动 55 ms | 电信 66 · 联通 56 · 移动 58 ms | 电信 CN2 · 联通 9929 | 有货 | 45.94.40.13 |
 | 2 | [莱卡云](https://vps.appsail.dev/lcayun/) | 日本 BGP 弹性 2 核 8G | 日本 | 2 核 / 8G / 30GB | $16.32 | 电信 54 · 联通 61 · 移动 72 ms | 电信 56 · 联通 56 · 移动 75（丢包 7%） ms | 电信 CN2 · 联通 9929 · 移动 CMI | 有货 | 64.83.35.136 |
-| 3 | [V.PS](https://vps.appsail.dev/vpshosting/) | SIN EPYC Enterprise（Performance，CTGNet） | 新加坡 | 4 核 / 8G / 120GB NVMe | $256.82 | 电信 62 · 联通 73 · 移动 77 ms | 电信 68 · 联通 75 · 移动 70 ms | 电信 CN2 · 联通 9929 | 有货 | 45.135.43.11 |
+| 3 | [V.PS](https://vps.appsail.dev/vpshosting/) | SIN EPYC Enterprise（Performance，CTGNet） | 新加坡 | 4 核 / 8G / 120GB NVMe | $256.74 | 电信 77（丢包 5%） · 联通 74 · 移动 69 ms | 电信 68 · 联通 75 · 移动 70 ms | 电信 CN2 · 联通 9929 | 有货 | 45.135.43.11 |
 | 4 | [Jtti](https://vps.appsail.dev/jtti/) | SG CLOUD 4C8G 月付 | 新加坡 | 4 核 / 8G / 50GB | $53.32 | 电信 67 · 联通 70 · 移动 73 ms | 电信 70 · 联通 74 · 移动 77 ms | 电信 CN2 · 联通 4837 · 移动 CMIN2 | 有货 | 177.5.76.254 |
 | 5 | [华纳云](https://vps.appsail.dev/hncloud/) | 日本轻量云 4C8G 200M | 东京 | 4 核 / 8G / 50GB | $50.67 | 电信 70 · 联通 78 · 移动 67 ms | 电信 74 · 联通 76 · 移动 74 ms | 电信 CN2 · 联通 4837 · 移动 CMIN2 | 有货 | 142.248.136.254 |
 | 6 | [Jtti](https://vps.appsail.dev/jtti/) | JP CLOUD 4C8G 月付 | 东京 | 4 核 / 8G / 50GB | $40.92 | 电信 71 · 联通 75 · 移动 64 ms | 电信 78（丢包 5%） · 联通 80 · 移动 67 ms | 电信 CN2 · 联通 9929 · 移动 CMIN2 | 有货 | 103.110.221.254 |
@@ -37,13 +37,13 @@
 | 商家 | 套餐 | 最快机房 | 香港探针延迟 | 配置 | 月价 (USD) |
 | --- | --- | --- | --- | --- | --- |
 | [DigitalOcean](https://vps.appsail.dev/digitalocean/) | Basic Droplet 8GiB | Singapore | 33 ms | 4 核 / 8G / 160GiB SSD | $48.00 |
-| [V.PS](https://vps.appsail.dev/vpshosting/) | SIN EPYC Enterprise（Performance，CTGNet） | Singapore | 35 ms | 4 核 / 8G / 120GB NVMe | $256.82 |
+| [V.PS](https://vps.appsail.dev/vpshosting/) | SIN EPYC Enterprise（Performance，CTGNet） | Singapore | 35 ms | 4 核 / 8G / 120GB NVMe | $256.74 |
 | [Hostinger](https://vps.appsail.dev/hostinger/) | KVM 2 | Malaysia | 38 ms | 2 核 / 8G / 100GB NVMe | $8.99 |
 | [HostKvm](https://vps.appsail.dev/hostkvm/) | 韩国 KR-Gold（海外 IP，含内地优化） | South Korea | 38 ms | 4 核 / 8G / 80GB | $15.00 |
 | [莱卡云](https://vps.appsail.dev/lcayun/) | 新加坡 弹性 2 核 8G | Singapore | 38 ms | 2 核 / 8G / 30GB | $25.41 |
 | [华纳云](https://vps.appsail.dev/hncloud/) | 日本轻量云 4C8G 200M | Tokyo | 47 ms | 4 核 / 8G / 50GB | $50.67 |
+| [HostDare](https://vps.appsail.dev/hostdare/) | 日本 Premium 软银 NVMe JSSD4 | Tokyo (SoftBank) | 47 ms | 4 核 / 8G / 160GB NVMe | $57.58 |
 | [HostKvm](https://vps.appsail.dev/hostkvm/) | 日本 Japan-Gold（海外 IP，东京） | Tokyo | 49 ms | 4 核 / 8G / 80GB | $15.00 |
-| [Jtti](https://vps.appsail.dev/jtti/) | JP CLOUD 4C8G 月付 | Tokyo | 49 ms | 4 核 / 8G / 50GB | $40.92 |
 
 ## 相关指南
 

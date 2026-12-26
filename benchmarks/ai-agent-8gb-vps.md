@@ -1,6 +1,6 @@
 # Best 8GB+ RAM VPS for AI Agents: Always-On Pricing & Latency Benchmark
 
-> Updated: 2026-12-25 · Full English guide: [https://vps.appsail.dev/en/guide/ai-agent/](https://vps.appsail.dev/en/guide/ai-agent/)
+> Updated: 2026-12-26 · Full English guide: [https://vps.appsail.dev/en/guide/ai-agent/](https://vps.appsail.dev/en/guide/ai-agent/)
 
 ## Why 8GB RAM Is the Sweet Spot for Always-On AI Agents
 
@@ -21,8 +21,8 @@
 | [Lcayun](https://vps.appsail.dev/en/lcayun/) | South Korea CN2 Elastic 2 vCPU 8G | 2 vCPU / 8GB / 20GB | South Korea | $17.64 | Monthly available | Check renewal | not stated | — |
 | [RAKsmart](https://vps.appsail.dev/en/raksmart/) | Silicon Valley Enterprise CN2 2 vCPU 8G (traffic billing, 1T) | 2 vCPU / 8GB / 50GB | Silicon Valley (San Jose) | $18.99 | Monthly available | Check renewal | 1TB | Los Angeles 11 ms · New York 104 ms · Frankfurt 220 ms · Tokyo 102 ms · Sydney 153 ms |
 | [Lcayun](https://vps.appsail.dev/en/lcayun/) | Singapore Elastic 2 vCPU 8G | 2 vCPU / 8GB / 30GB | Singapore | $25.41 | Monthly available | Check renewal | 1000GB | Los Angeles 169 ms · New York 215 ms · Frankfurt 155 ms · Tokyo 68 ms · Sydney 93 ms |
-| [TmhHost](https://vps.appsail.dev/en/tmhhost/) | US 9929 #6 | 4 vCPU / 8GB / 60GB SSD | Los Angeles | $25.86 | Monthly available | Check renewal | 4000GB | Los Angeles 7 ms · New York 61 ms · Frankfurt 138 ms · Tokyo 99 ms · Sydney 151 ms |
-| [TmhHost](https://vps.appsail.dev/en/tmhhost/) | US 4837 #6 | 4 vCPU / 8GB / 60GB SSD | Los Angeles | $25.86 | Monthly available | Check renewal | 5000GB | Los Angeles 1 ms · New York 65 ms · Frankfurt 141 ms · Tokyo 113 ms · Sydney 145 ms |
+| [TmhHost](https://vps.appsail.dev/en/tmhhost/) | US 9929 #6 | 4 vCPU / 8GB / 60GB SSD | Los Angeles | $25.86 | Monthly available | Check renewal | 4000GB | Los Angeles 1 ms · New York 111 ms · Frankfurt 149 ms · Tokyo 100 ms · Sydney 149 ms |
+| [TmhHost](https://vps.appsail.dev/en/tmhhost/) | US 4837 #6 | 4 vCPU / 8GB / 60GB SSD | Los Angeles | $25.86 | Monthly available | Check renewal | 5000GB | Los Angeles 1 ms · New York 75 ms · Frankfurt 158 ms · Tokyo 111 ms · Sydney 145 ms |
 | [Lcayun](https://vps.appsail.dev/en/lcayun/) | Taiwan Elastic 2 vCPU 8G | 2 vCPU / 8GB / 30GB | Taiwan | $26.61 | Monthly available | Check renewal | 1000GB | — |
 | [BandwagonHost](https://vps.appsail.dev/en/bandwagonhost/) | 160G KVM PROMO | 5 vCPU / 8GB / 160GB SSD | Same price in every data centre | $33.33 | Monthly available | Check renewal | 4TB | Los Angeles 2 ms · New York 118 ms · Frankfurt 156 ms · Tokyo 100 ms · Sydney 143 ms |
 | [HNCloud](https://vps.appsail.dev/en/hncloud/) | US cloud 4C8G 5M | 4 vCPU / 8GB / 50GB | Los Angeles | $37.56 | Monthly available | Check renewal | unlimited traffic | Los Angeles 31 ms · New York 101 ms · Frankfurt 154 ms · Tokyo 106 ms · Sydney 142 ms |

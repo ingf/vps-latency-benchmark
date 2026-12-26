@@ -1,6 +1,6 @@
 # Japan VPS Low-Latency to China Daily & Evening-Peak Benchmark（日本 VPS 回国延迟实测）
 
-> Updated: 2026-12-25 · Canonical guides on vps.appsail.dev: [ZH (/guide/japan-vps/)](https://vps.appsail.dev/guide/japan-vps/) · [EN (/en/guide/japan-vps/)](https://vps.appsail.dev/en/guide/japan-vps/)
+> Updated: 2026-12-26 · Canonical guides on vps.appsail.dev: [ZH (/guide/japan-vps/)](https://vps.appsail.dev/guide/japan-vps/) · [EN (/en/guide/japan-vps/)](https://vps.appsail.dev/en/guide/japan-vps/)
 
 Tokyo and Osaka VPS plans measured from China Telecom, Unicom, and Mobile probes (daily baseline + 21:00 CST evening peak).
 
@@ -8,12 +8,13 @@ Tokyo and Osaka VPS plans measured from China Telecom, Unicom, and Mobile probes
 
 | Vendor / 商家 | Plan / 套餐 | Location | Route | Specs | Port / Traffic | Monthly (USD) | Daily Ping | 21:00 CST Peak | Outbound Trace | Stock | Test IP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| [V.PS](https://vps.appsail.dev/vpshosting/) | NRT EPYC Flash Gen 2（Performance，CTGNet） | 东京 | CN2 GIA, CMIN2（三网优化） | 2 核 / 4G / 30GB NVMe | 1Gbps / 1TB | $64.17 | 电信 57 · 联通 52 · 移动 56 ms | 电信 66 · 联通 56 · 移动 58 ms | 电信 CN2 · 联通 9929 | 有货 | 45.94.40.13 |
-| [V.PS](https://vps.appsail.dev/vpshosting/) | NRT EPYC Flow Gen 2（Performance，CTGNet） | 东京 | CN2 GIA, CMIN2（三网优化） | 2 核 / 8G / 60GB NVMe | 1.25Gbps / 2TB | $128.38 | 电信 57 · 联通 52 · 移动 56 ms | 电信 66 · 联通 56 · 移动 58 ms | 电信 CN2 · 联通 9929 | 有货 | 45.94.40.13 |
+| [V.PS](https://vps.appsail.dev/vpshosting/) | NRT EPYC Flash Gen 2（Performance，CTGNet） | 东京 | CN2 GIA, CMIN2（三网优化） | 2 核 / 4G / 30GB NVMe | 1Gbps / 1TB | $64.15 | 电信 50 · 联通 56 · 移动 55 ms | 电信 66 · 联通 56 · 移动 58 ms | 电信 CN2 · 联通 9929 | 有货 | 45.94.40.13 |
+| [V.PS](https://vps.appsail.dev/vpshosting/) | NRT EPYC Flow Gen 2（Performance，CTGNet） | 东京 | CN2 GIA, CMIN2（三网优化） | 2 核 / 8G / 60GB NVMe | 1.25Gbps / 2TB | $128.34 | 电信 50 · 联通 56 · 移动 55 ms | 电信 66 · 联通 56 · 移动 58 ms | 电信 CN2 · 联通 9929 | 有货 | 45.94.40.13 |
 | [莱卡云](https://vps.appsail.dev/lcayun/) | 日本 BGP 弹性最低配 | 日本 | 普通线路 | 1 核 / 1G / 30GB | 100Mbps / 未写明 | $4.36 | 电信 54 · 联通 61 · 移动 72 ms | 电信 56 · 联通 56 · 移动 75（丢包 7%） ms | 电信 CN2 · 联通 9929 · 移动 CMI | 有货 | 64.83.35.136 |
 | [莱卡云](https://vps.appsail.dev/lcayun/) | 日本 BGP 弹性 2 核 8G | 日本 | 普通线路 | 2 核 / 8G / 30GB | 100Mbps / 500GB | $16.32 | 电信 54 · 联通 61 · 移动 72 ms | 电信 56 · 联通 56 · 移动 75（丢包 7%） ms | 电信 CN2 · 联通 9929 · 移动 CMI | 有货 | 64.83.35.136 |
 | [Jtti](https://vps.appsail.dev/jtti/) | JP CLOUD 1C1G 月付 | 东京 | 普通线路 | 1 核 / 1G / 50GB | 5Mbps / 不限流量 | $8.31 | 电信 71 · 联通 75 · 移动 64 ms | 电信 78（丢包 5%） · 联通 80 · 移动 67 ms | 电信 CN2 · 联通 9929 · 移动 CMIN2 | 有货 | 103.110.221.254 |
 | [Jtti](https://vps.appsail.dev/jtti/) | JP CLOUD 4C8G 月付 | 东京 | 普通线路 | 4 核 / 8G / 50GB | 5Mbps / 不限流量 | $40.92 | 电信 71 · 联通 75 · 移动 64 ms | 电信 78（丢包 5%） · 联通 80 · 移动 67 ms | 电信 CN2 · 联通 9929 · 移动 CMIN2 | 有货 | 103.110.221.254 |
+| [HostDare](https://vps.appsail.dev/hostdare/) | 日本 Premium 软银 NVMe JSSD4 | 东京（软银） | 普通线路 | 4 核 / 8G / 160GB NVMe | 100Mbps / 2500GB | $57.58 | 电信 72 · 联通 60 · 移动 79 ms | 电信 91（丢包 20%） · 联通 119（丢包 9%） · 移动 88（丢包 8%） ms | 电信 163 · 联通 4837 · 移动 CMNET | 有货 | 45.12.89.80 |
 | [华纳云](https://vps.appsail.dev/hncloud/) | 日本轻量云 1C1G 200M | 东京 | CN2, CMIN2 | 1 核 / 1G / 50GB | 200Mbps（独享） / 800GB（双向） | $12.78 | 电信 70 · 联通 78 · 移动 67 ms | 电信 74 · 联通 76 · 移动 74 ms | 电信 CN2 · 联通 4837 · 移动 CMIN2 | 有货 | 142.248.136.254 |
 | [华纳云](https://vps.appsail.dev/hncloud/) | 日本轻量云 4C8G 200M | 东京 | CN2, CMIN2 | 4 核 / 8G / 50GB | 200Mbps（独享） / 1600GB（双向） | $50.67 | 电信 70 · 联通 78 · 移动 67 ms | 电信 74 · 联通 76 · 移动 74 ms | 电信 CN2 · 联通 4837 · 移动 CMIN2 | 有货 | 142.248.136.254 |
 | [HostKvm](https://vps.appsail.dev/hostkvm/) | 日本 Japan-Bronze（海外 IP，东京） | 东京 | 普通线路 | 2 核 / 4G / 40GB | 150Mbps / 750GB | $8.00 | 电信 91 · 联通 60 · 移动 87 ms | 电信 128（丢包 23%） · 联通 130（丢包 6%） · 移动 87 ms | 电信 163 · 联通 4837 · 移动 CMI | 有货 | 103.85.24.141 |
@@ -26,12 +27,11 @@ Tokyo and Osaka VPS plans measured from China Telecom, Unicom, and Mobile probes
 | [DMIT](https://vps.appsail.dev/dmit/) | TYO.AS3.Pro.TINY（Premium） | 东京 | CN2 GIA | 1 核 / 1G / 20GB SSD | 1Gbps / 500GB | $29.90 | 电信 63 · 联通 63 · 移动 60 ms | 电信 72 · 联通 75 · 移动 81（丢包 13%） ms | 电信 CN2 · 联通 4837 | 缺货 | 191.222.210.210 |
 | [DMIT](https://vps.appsail.dev/dmit/) | TYO.AS3.Pro.MEDIUM（Premium） | 东京 | CN2 GIA | 4 核 / 8G / 160GB SSD | 1Gbps / 6000GB | $419.90 | 电信 63 · 联通 63 · 移动 60 ms | 电信 72 · 联通 75 · 移动 81（丢包 13%） ms | 电信 CN2 · 联通 4837 | 缺货 | 191.222.210.210 |
 | [HostDare](https://vps.appsail.dev/hostdare/) | 日本 Premium 软银 NVMe JSSD0 | 东京（软银） | 普通线路 | 1 核 / 768M / 10GB NVMe | 30Mbps / 250GB | $3.83 | 电信 72 · 联通 60 · 移动 79 ms | 电信 91（丢包 20%） · 联通 119（丢包 9%） · 移动 88（丢包 8%） ms | 电信 163 · 联通 4837 · 移动 CMNET | 缺货 | 45.12.89.80 |
-| [HostDare](https://vps.appsail.dev/hostdare/) | 日本 Premium 软银 NVMe JSSD4 | 东京（软银） | 普通线路 | 4 核 / 8G / 160GB NVMe | 100Mbps / 2500GB | $57.58 | 电信 72 · 联通 60 · 移动 79 ms | 电信 91（丢包 20%） · 联通 119（丢包 9%） · 移动 88（丢包 8%） ms | 电信 163 · 联通 4837 · 移动 CMNET | 缺货 | 45.12.89.80 |
-| [V.PS](https://vps.appsail.dev/vpshosting/) | KIX Edge Green（Edge KVM，IIJ） | 大阪 | 普通线路 | 1 核 / 2G / 20GB NVMe | 1Gbps / 1TB | $9.58 | 电信 74 · 联通 70 · 移动 84 ms | 电信 259（丢包 12%） · 联通 126（丢包 26%） · 移动 91 ms | 电信 163 · 联通 4837 · 移动 CMI | 缺货 | 103.88.44.26 |
-| [V.PS](https://vps.appsail.dev/vpshosting/) | KIX Premium（Cloud KVM，IIJ） | 大阪 | 普通线路 | 8 核 / 8G / 80GB SSD | 1Gbps / 1TB | $21.35 | 电信 74 · 联通 70 · 移动 84 ms | 电信 259（丢包 12%） · 联通 126（丢包 26%） · 移动 91 ms | 电信 163 · 联通 4837 · 移动 CMI | 缺货 | 103.88.44.26 |
-| [V.PS](https://vps.appsail.dev/vpshosting/) | KIX Edge Yellow（Edge KVM，IIJ） | 大阪 | 普通线路 | 4 核 / 8G / 80GB NVMe | 1Gbps / 4TB | $38.48 | 电信 74 · 联通 70 · 移动 84 ms | 电信 259（丢包 12%） · 联通 126（丢包 26%） · 移动 91 ms | 电信 163 · 联通 4837 · 移动 CMI | 缺货 | 103.88.44.26 |
-| [V.PS](https://vps.appsail.dev/vpshosting/) | NRT Pro（Cloud KVM，软银） | 东京 | 普通线路 | 4 核 / 4G / 40GB NVMe | 1Gbps / 1TB | $10.65 | 电信 101 · 联通 103 · 移动 83 ms | 电信 127（丢包 23%） · 联通 142 · 移动 89（丢包 6%） ms | 电信 163 · 联通 4837 · 移动 CMNET | 缺货 | 103.201.131.7 |
-| [V.PS](https://vps.appsail.dev/vpshosting/) | NRT Premium（Cloud KVM，软银） | 东京 | 普通线路 | 8 核 / 8G / 80GB NVMe | 1Gbps / 1TB | $21.35 | 电信 101 · 联通 103 · 移动 83 ms | 电信 127（丢包 23%） · 联通 142 · 移动 89（丢包 6%） ms | 电信 163 · 联通 4837 · 移动 CMNET | 缺货 | 103.201.131.7 |
+| [V.PS](https://vps.appsail.dev/vpshosting/) | KIX Edge Green（Edge KVM，IIJ） | 大阪 | 普通线路 | 1 核 / 2G / 20GB NVMe | 1Gbps / 1TB | $9.58 | 电信 77 · 联通 73 · 移动 74 ms | 电信 259（丢包 12%） · 联通 126（丢包 26%） · 移动 91 ms | 电信 163 · 联通 4837 · 移动 CMI | 缺货 | 103.88.44.26 |
+| [V.PS](https://vps.appsail.dev/vpshosting/) | KIX Premium（Cloud KVM，IIJ） | 大阪 | 普通线路 | 8 核 / 8G / 80GB SSD | 1Gbps / 1TB | $21.35 | 电信 77 · 联通 73 · 移动 74 ms | 电信 259（丢包 12%） · 联通 126（丢包 26%） · 移动 91 ms | 电信 163 · 联通 4837 · 移动 CMI | 缺货 | 103.88.44.26 |
+| [V.PS](https://vps.appsail.dev/vpshosting/) | KIX Edge Yellow（Edge KVM，IIJ） | 大阪 | 普通线路 | 4 核 / 8G / 80GB NVMe | 1Gbps / 4TB | $38.47 | 电信 77 · 联通 73 · 移动 74 ms | 电信 259（丢包 12%） · 联通 126（丢包 26%） · 移动 91 ms | 电信 163 · 联通 4837 · 移动 CMI | 缺货 | 103.88.44.26 |
+| [V.PS](https://vps.appsail.dev/vpshosting/) | NRT Pro（Cloud KVM，软银） | 东京 | 普通线路 | 4 核 / 4G / 40GB NVMe | 1Gbps / 1TB | $10.65 | 电信 105（丢包 5%） · 联通 119 · 移动 76 ms | 电信 127（丢包 23%） · 联通 142 · 移动 89（丢包 6%） ms | 电信 163 · 联通 4837 · 移动 CMNET | 缺货 | 103.201.131.7 |
+| [V.PS](https://vps.appsail.dev/vpshosting/) | NRT Premium（Cloud KVM，软银） | 东京 | 普通线路 | 8 核 / 8G / 80GB NVMe | 1Gbps / 1TB | $21.35 | 电信 105（丢包 5%） · 联通 119 · 移动 76 ms | 电信 127（丢包 23%） · 联通 142 · 移动 89（丢包 6%） ms | 电信 163 · 联通 4837 · 移动 CMNET | 缺货 | 103.201.131.7 |
 
 ## More Benchmarks & Interactive Filters
 

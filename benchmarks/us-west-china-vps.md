@@ -1,6 +1,6 @@
 # US West Coast China-Optimized VPS Evening-Peak Benchmark（美西优化线路晚高峰实测）
 
-> Updated: 2026-12-25 · Canonical guide: [https://vps.appsail.dev/guide/us-cn2-vps/](https://vps.appsail.dev/guide/us-cn2-vps/) · Related: [CN2 GIA Guide (ZH)](https://vps.appsail.dev/guide/cn2-gia-vps/) · [CN2 GIA Guide (EN)](https://vps.appsail.dev/en/guide/cn2-gia-vps/)
+> Updated: 2026-12-26 · Canonical guide: [https://vps.appsail.dev/guide/us-cn2-vps/](https://vps.appsail.dev/guide/us-cn2-vps/) · Related: [CN2 GIA Guide (ZH)](https://vps.appsail.dev/guide/cn2-gia-vps/) · [CN2 GIA Guide (EN)](https://vps.appsail.dev/en/guide/cn2-gia-vps/)
 
 US West Coast data centres (Los Angeles, San Jose / Silicon Valley) sit around **150–180 ms** from mainland China by physical distance, but China-optimized routes (**CN2 GIA**, **AS9929**, **CMIN2**) keep evening-peak packet loss near zero while offering much higher bandwidth and RAM-per-dollar than Asia nodes—and full Anthropic/Claude region support.
 
@@ -42,7 +42,7 @@ US West Coast data centres (Los Angeles, San Jose / Silicon Valley) sit around *
 
 | Vendor / 商家 | Plan / 套餐 | Location | Specs | Monthly (USD) | China Daily Ping | China 21:00 Peak | US Probe Ping |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| [Hostinger](https://vps.appsail.dev/hostinger/) | KVM 2 | 各机房同价 | 2 核 / 8G / 100GB NVMe | $8.99 | 电信 272 · 联通 259 · 移动 183 ms | 电信 275（丢包 25%） · 联通 428（丢包 15%） · 移动 180（丢包 21%） ms | Los Angeles 13 ms · New York 9 ms |
+| [Hostinger](https://vps.appsail.dev/hostinger/) | KVM 2 | 各机房同价 | 2 核 / 8G / 100GB NVMe | $8.99 | 电信 272 · 联通 259 · 移动 183 ms | 电信 328（丢包 55%） · 联通 248（丢包 11%） · 移动 142 ms | Los Angeles 13 ms · New York 9 ms |
 | [RackNerd](https://vps.appsail.dev/racknerd/) | 8 GB KVM VPS Special | 各机房同价 | 7 核 / 8G / 150GB SSD | $10.00 | 电信 169 · 联通 185 · 移动 210 ms | 电信 176 · 联通 248（丢包 13%） · 移动 208（丢包 10%） ms | Los Angeles 1 ms · New York 73 ms |
 | [搬瓦工](https://vps.appsail.dev/bandwagonhost/) | 160G KVM PROMO | 各机房同价 | 5 核 / 8G / 160GB SSD | $33.33 | 电信 160 · 联通 186 · 移动 209 ms | 电信 163（丢包 10%） · 联通 184 · 移动 225（丢包 7%） ms | Los Angeles 2 ms · New York 118 ms |
 | [DigitalOcean](https://vps.appsail.dev/digitalocean/) | Basic Droplet 8GiB | 各机房同价 | 4 核 / 8G / 160GiB SSD | $48.00 | 电信 333 · 联通 330 · 移动 165 ms | 电信 291（丢包 20%） · 联通 408 · 移动 146 ms | Los Angeles 10 ms · New York 1 ms |

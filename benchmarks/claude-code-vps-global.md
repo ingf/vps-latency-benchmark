@@ -1,6 +1,6 @@
 # Best VPS for Claude Code: 8GB Plans & 8-City Measured Latency Benchmark
 
-> Updated: 2026-12-25 · Full guide & setup checklist: [https://vps.appsail.dev/en/guide/claude-code-vps/](https://vps.appsail.dev/en/guide/claude-code-vps/)
+> Updated: 2026-12-26 · Full guide & setup checklist: [https://vps.appsail.dev/en/guide/claude-code-vps/](https://vps.appsail.dev/en/guide/claude-code-vps/)
 
 *Scope: Readers outside mainland China, Hong Kong, and Macau. For China/HK/Macau evening-peak routing, see [claude-code-vps-china.md](./claude-code-vps-china.md).*
 
@@ -41,8 +41,8 @@
 | [Lcayun](https://vps.appsail.dev/en/lcayun/) | South Korea CN2 Elastic 2 vCPU 8G | 2 vCPU / 8GB / 20GB | $17.64 | — | — | — | — | — | — | — | — |
 | [RAKsmart](https://vps.appsail.dev/en/raksmart/) | Silicon Valley Enterprise CN2 2 vCPU 8G (traffic billing, 1T) | 2 vCPU / 8GB / 50GB | $18.99 | 11 | 104 | 183 | 138 | 220 | 102 | 139 | 153 |
 | [Lcayun](https://vps.appsail.dev/en/lcayun/) | Singapore Elastic 2 vCPU 8G | 2 vCPU / 8GB / 30GB | $25.41 | 169 | 215 | 353 | 170 | 155 | 68 | 52 | 93 |
-| [TmhHost](https://vps.appsail.dev/en/tmhhost/) | US 9929 #6 | 4 vCPU / 8GB / 60GB SSD | $25.86 | 7 | 61 | 173 | 133 | 138 | 99 | 169 | 151 |
-| [TmhHost](https://vps.appsail.dev/en/tmhhost/) | US 4837 #6 | 4 vCPU / 8GB / 60GB SSD | $25.86 | 1 | 65 | 172 | 133 | 141 | 113 | 166 | 145 |
+| [TmhHost](https://vps.appsail.dev/en/tmhhost/) | US 9929 #6 | 4 vCPU / 8GB / 60GB SSD | $25.86 | 1 | 111 | 169 | 133 | 149 | 100 | 145 | 149 |
+| [TmhHost](https://vps.appsail.dev/en/tmhhost/) | US 4837 #6 | 4 vCPU / 8GB / 60GB SSD | $25.86 | 1 | 75 | 172 | 133 | 158 | 111 | 141 | 145 |
 | [Lcayun](https://vps.appsail.dev/en/lcayun/) | Taiwan Elastic 2 vCPU 8G | 2 vCPU / 8GB / 30GB | $26.61 | — | — | — | — | — | — | — | — |
 
 ## Related Guides on vps.appsail.dev
